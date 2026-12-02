@@ -1125,8 +1125,12 @@ img,video,iframe{max-width:100%;height:auto}
 .loc-video-play-btn{width:56px;height:56px;border:.5px solid rgba(255,255,255,0.55);border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.3);backdrop-filter:blur(4px);transition:background .2s,transform .2s}
 .loc-video-thumb:hover .loc-video-play-btn{background:rgba(0,0,0,.55)}
 .loc-video-play-btn::after{content:'';display:block;width:0;height:0;border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent rgba(255,255,255,0.9);margin-left:4px}
+.loc-video.rev{grid-template-columns:1fr 1.6fr}
+.loc-video.rev>.loc-video-media{order:2}
 @media(max-width:900px){
   .loc-video{grid-template-columns:1fr;padding:2rem 1.5rem;gap:2rem}
+  .loc-video.rev{grid-template-columns:1fr}
+  .loc-video.rev>.loc-video-media{order:0}
 }
 
 /* ── ATTREZZATURA ── */
@@ -1759,6 +1763,32 @@ body.lang-fr [data-lang="fr"]{display:inline}
     <span data-lang="fr">Voir les projets sélectionnés →</span></a>
     </div>
   </div>
+  <!-- VIDEO MIKE DOUGHTY · live session -->
+  <div class="loc-video rev">
+    <div class="loc-video-media">
+      <button type="button" class="loc-video-thumb" onclick="openMedia(18)" aria-label="Mike Doughty Plays His New Album Live, a Few Feet from the Audience" style="display:block;width:100%;border:none;padding:0;background:none;text-align:left;font:inherit;color:inherit">
+        <img src="https://img.youtube.com/vi/rS54OM6c6Xk/hqdefault.jpg" alt="Mike Doughty Plays His New Album Live, a Few Feet from the Audience" loading="lazy" style="width:100%;height:100%;object-fit:cover" onerror="this.src='https://img.youtube.com/vi/rS54OM6c6Xk/mqdefault.jpg'">
+        <div class="loc-video-play"><div class="loc-video-play-btn"></div></div>
+      </button>
+    </div>
+    <div>
+      <div class="lbl" style="margin-bottom:1.2rem"><span data-lang="it">Live session · Studio 33</span><span data-lang="en">Live session · Studio 33</span>
+    <span data-lang="es">Live session · Studio 33</span>
+    <span data-lang="fr">Live session · Studio 33</span></div>
+      <h2 style="font-size:39.0px;font-weight:400;line-height:1.25;color:var(--w);margin-bottom:1rem;letter-spacing:-.01em">
+        <span data-lang="it">Mike Doughty dal vivo,<br><em style="font-style:italic;color:rgba(26,26,26,0.88)">a pochi passi dal pubblico.</em></span>
+        <span data-lang="en">Mike Doughty live,<br><em style="font-style:italic;color:rgba(26,26,26,0.88)">a few feet from the audience.</em></span>
+        <span data-lang="es">Mike Doughty en directo,<br><em style="font-style:italic;color:rgba(26,26,26,0.88)">a pocos pasos del público.</em></span>
+        <span data-lang="fr">Mike Doughty en live,<br><em style="font-style:italic;color:rgba(26,26,26,0.88)">à quelques pas du public.</em></span>
+      </h2>
+      <p style="font-size:20.0px;line-height:1.8;color:rgba(26,26,26,0.88)"><span data-lang="it">Il cantautore americano ha suonato dal vivo il suo nuovo album a Studio 33, con il pubblico a pochi passi. Il concerto è sul nostro canale YouTube: un esempio di come raccontiamo in video i live che ospitiamo.</span><span data-lang="en">The American singer-songwriter played his new album live at Studio 33, with the audience just a few feet away. The concert is on our YouTube channel: an example of how we capture on video the live shows we host.</span>
+    <span data-lang="es">El cantautor estadounidense tocó en directo su nuevo álbum en Studio 33, con el público a pocos pasos. El concierto está en nuestro canal de YouTube: un ejemplo de cómo contamos en vídeo los directos que acogemos.</span>
+    <span data-lang="fr">L'auteur-compositeur américain a joué en live son nouvel album à Studio 33, avec le public à quelques pas. Le concert est sur notre chaîne YouTube : un exemple de la façon dont nous racontons en vidéo les lives que nous accueillons.</span></p>
+      <a class="btn" href="../works/" style="margin-top:1.5rem;display:inline-flex"><span data-lang="it">Guarda tutti i video →</span><span data-lang="en">See all the videos →</span>
+    <span data-lang="es">Ver todos los vídeos →</span>
+    <span data-lang="fr">Voir toutes les vidéos →</span></a>
+    </div>
+  </div>
 
   <!-- GRIGLIA LAVORI -->
   <div id="proj-grid">
@@ -2304,7 +2334,7 @@ function lcScroll(dir){
 
 
 // ── HAPPENING: player unificato mp4 + YouTube ──
-var mediaList = [{"k": "yt", "id": "TAIl1kGzfgY"}, {"k": "yt", "id": "cAbYwjUUnNM"}, {"k": "yt", "id": "Ly_N43oBCjY"}, {"k": "yt", "id": "lToVif3BLOM"}, {"k": "yt", "id": "CyyuGcd8tzI"}, {"k": "yt", "id": "oFecVPRzqOk"}, {"k": "yt", "id": "BgwqRhtAS-E"}, {"k": "yt", "id": "vatRi9NDiOI"}, {"k": "yt", "id": "yDXAGZNv6ro"}, {"k": "yt", "id": "lKp_zMsbI-I"}, {"k": "yt", "id": "fHH1BdIk1X8"}, {"k": "yt", "id": "1KyvuRJh6tQ"}, {"k": "yt", "id": "WyDrpVguz28"}, {"k": "yt", "id": "6tKxVS9Fi8A"}, {"k": "yt", "id": "B6BxBXnB2pM"}, {"k": "yt", "id": "rFxvfyGsTyc"}, {"k": "yt", "id": "2wJ0v4LIan8"}, {"k": "yt", "id": "w2tf1YFWsoU"}];
+var mediaList = [{"k": "yt", "id": "TAIl1kGzfgY"}, {"k": "yt", "id": "cAbYwjUUnNM"}, {"k": "yt", "id": "Ly_N43oBCjY"}, {"k": "yt", "id": "lToVif3BLOM"}, {"k": "yt", "id": "CyyuGcd8tzI"}, {"k": "yt", "id": "oFecVPRzqOk"}, {"k": "yt", "id": "BgwqRhtAS-E"}, {"k": "yt", "id": "vatRi9NDiOI"}, {"k": "yt", "id": "yDXAGZNv6ro"}, {"k": "yt", "id": "lKp_zMsbI-I"}, {"k": "yt", "id": "fHH1BdIk1X8"}, {"k": "yt", "id": "1KyvuRJh6tQ"}, {"k": "yt", "id": "WyDrpVguz28"}, {"k": "yt", "id": "6tKxVS9Fi8A"}, {"k": "yt", "id": "B6BxBXnB2pM"}, {"k": "yt", "id": "rFxvfyGsTyc"}, {"k": "yt", "id": "2wJ0v4LIan8"}, {"k": "yt", "id": "w2tf1YFWsoU"}, {"k": "yt", "id": "rS54OM6c6Xk"}];
 function openMedia(i){
   var m = mediaList[i];
   if(!m || !m.id) return;
