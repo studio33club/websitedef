@@ -1582,7 +1582,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
     <span data-lang="fr">Chiara Civello &amp; Clap! Clap! Live in Rome…</span></span></div>
       </button>
       <button class="car-item" onclick="openMedia(3)" aria-label="PDR 125 EDOARDO PESCE, DANIELE RIELLI, GUIDO VITIELLO: Chi è Lo Stregone? Chef o Santone? (short)">
-        <div class="car-media" style="background-image:url('https://img.youtube.com/vi/r61dpUHxDrA/hqdefault.jpg')"><i class="ti ti-brand-youtube car-src"></i><span class="car-play"></span></div>
+        <div class="car-media" style="background-image:url('https://img.youtube.com/vi/r61dpUHxDrA/hqdefault.jpg')"><i class="ti ti-brand-youtube car-src"></i><span class="car-play"></span><span style="position:absolute;top:.6rem;right:.6rem;width:26px;height:26px;box-shadow:0 1px 4px rgba(0,0,0,.3);border-radius:50%;overflow:hidden"><img src="../pdr-logo-circle.png" alt="PDR - Il Podcast di Daniele Rielli" title="In collaborazione con PDR - Il Podcast di Daniele Rielli" style="width:26px;height:26px;display:block"></span></div>
         <div class="car-meta"><span class="car-kind">YouTube</span><span class="car-title"><span data-lang="it">PDR 125 EDOARDO PESCE, DANIELE RIELLI…</span><span data-lang="en">PDR 125 EDOARDO PESCE, DANIELE RIELLI…</span>
     <span data-lang="es">PDR 125 EDOARDO PESCE, DANIELE RIELLI…</span>
     <span data-lang="fr">PDR 125 EDOARDO PESCE, DANIELE RIELLI…</span></span></div>
@@ -2348,7 +2348,7 @@ function s33InitScrollReveal(){
     var found = Array.prototype.slice.call(sec.querySelectorAll(ITEMS));
     var kept = [];
     found.forEach(function(el){
-      if(el.closest('[data-no-reveal]')) return;
+      if(el.closest('[data-no-reveal],.car-media,.hv-media')) return; // niente reveal sui bollini dei video
       if(!el.offsetParent && getComputedStyle(el).position !== 'fixed') return; // nascosto (es. altra lingua)
       for(var i=0;i<kept.length;i++){ if(kept[i].contains(el)) return; }      // già dentro un elemento animato
       kept.push(el);
