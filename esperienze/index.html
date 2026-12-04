@@ -1992,9 +1992,14 @@ body.lang-fr [data-lang="fr"]{display:inline}
       e.preventDefault(); err.classList.remove('show'); btn.disabled=true;
       fetch(form.getAttribute('action'),{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
         .then(function(r){
-          if(r.ok){ form.style.display='none'; ok.classList.add('show'); form.reset(); if(window.s33Conv) s33Conv('esperienze'); /* Lead Created (OpenAI Ads) */ if(window.oaiq) oaiq("measure", "lead_created", { type: "customer_action" }); }
+          if(r.ok){ form.style.display='none'; ok.classList.add('show'); form.reset(); /* conversione Google Ads: vedi listener submit sotto */ /* Lead Created (OpenAI Ads) */ if(window.oaiq) oaiq("measure", "lead_created", { type: "customer_action" }); }
           else{ err.classList.add('show'); btn.disabled=false; }
         }).catch(function(){ err.classList.add('show'); btn.disabled=false; });
+    });
+    // Google Ads «Richiesta esperienze»: listener esplicito sul submit, fire-and-forget
+    // (nessun preventDefault, non tocca l'invio a Formspree). Scatta solo a form valido.
+    form.addEventListener('submit',function(){
+      try{ if(window.gtag) gtag('event','conversion',{'send_to':'AW-18287143012/6x1ACP2JkbwdEOTQ_o9E'}); }catch(e){}
     });
   })();
   </script>
