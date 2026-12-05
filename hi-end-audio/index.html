@@ -2128,6 +2128,8 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
   // Consent Mode "advanced": il tag Google parte subito ma, finché non accetti, è in modalità
   // limitata (nessun cookie, solo segnali anonimi); «Accetta» lo porta in modalità completa.
   gtag('set', 'ads_data_redaction', true);
+  // Conserva gclid/wbraid nei link interni quando i cookie sono negati (attribuzione conversioni)
+  gtag('set', 'url_passthrough', true);
   var s = document.createElement('script'); s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ADS;
   document.head.appendChild(s);
