@@ -1474,13 +1474,13 @@ body.lang-fr [data-lang="fr"]{display:inline}
         </p>
       </div>
       <div class="dj-actions">
-        <a class="btn" href="https://www.accademiaitalianadj.org/" target="_blank" rel="noopener">
+        <a class="btn" href="https://www.accademiaitalianadj.org/iscrizione/corso-dj-corso-produzione/" target="_blank" rel="noopener">
           <span data-lang="it">Iscriviti online →</span>
           <span data-lang="en">Enrol online →</span>
           <span data-lang="es">Inscríbete online →</span>
           <span data-lang="fr">S'inscrire en ligne →</span>
         </a>
-        <a class="btn" href="https://wa.me/393347029456" data-wa-msg="dj" target="_blank" rel="noopener" onclick="window.s33Conv&amp;&amp;s33Conv('whatsapp')">
+        <a class="btn" href="https://wa.me/393496503399" data-wa-msg="dj" target="_blank" rel="noopener" onclick="window.s33Conv&amp;&amp;s33Conv('whatsapp')">
           <span data-lang="it">Scrivici su WhatsApp →</span>
           <span data-lang="en">Message us on WhatsApp →</span>
           <span data-lang="es">Escríbenos por WhatsApp →</span>
@@ -2015,10 +2015,11 @@ var S33_WA_MSG = {
 };
 
 function updateWaLinks(lang) {
-  document.querySelectorAll('a[href^="https://wa.me/393347029456"]').forEach(function(a) {
+  document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a) {
+    var num = (a.getAttribute('href').match(/^https:\/\/wa\.me\/(\d+)/) || [])[1] || '393347029456';
     var cat = a.getAttribute('data-wa-msg') || 'generic';
     var msg = (S33_WA_MSG[cat] && S33_WA_MSG[cat][lang]) || S33_WA_MSG.generic[lang] || S33_WA_MSG.generic.it;
-    a.href = 'https://wa.me/393347029456?text=' + encodeURIComponent(msg);
+    a.href = 'https://wa.me/' + num + '?text=' + encodeURIComponent(msg);
   });
 }
 
