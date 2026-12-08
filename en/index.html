@@ -1478,6 +1478,30 @@ body.lang-fr [data-lang="fr"]{display:inline}
 <div class="page active" id="page-home">
 
   <!-- HERO CAROSELLO -->
+  <!-- s33-attrito: si nasconde da solo dal 14/12/2026 -->
+<style>
+.s33-attrito{display:flex;flex-wrap:wrap;background:#f00;color:#fff}
+.s33-attrito .im{flex:1 1 300px;display:block;background:#f0f}
+.s33-attrito .im img{display:block;width:100%;height:100%;max-height:420px;object-fit:contain}
+.s33-attrito .tx{flex:1 1 360px;padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.7rem}
+.s33-attrito .k{font-size:13px;font-weight:700;text-transform:uppercase}
+.s33-attrito h2{margin:0;color:#fff;font-family:Helvetica,Arial,sans-serif;font-size:clamp(52px,8vw,96px);line-height:.95;font-weight:900;letter-spacing:-.03em!important}
+.s33-attrito .d{font-size:20px;font-weight:700}
+.s33-attrito p{margin:0;font-size:15px;line-height:1.55;max-width:34rem;color:#fff}
+.s33-attrito .cta{margin-top:.6rem;background:#fff;color:#c00;padding:.9rem 1.6rem;font-size:14px;font-weight:700;text-transform:uppercase;text-decoration:none}
+</style>
+<section class="s33-attrito" id="s33-attrito" aria-label="Attrito">
+  <a class="im" href="https://calendly.com/studio33trastevere/attrito" target="_blank" rel="noopener"><img src="/attrito-studio33.jpg" alt="Attrito, Sunday 13 December at Studio 33" onerror="this.parentNode.style.display='none'"></a>
+  <div class="tx">
+    <span class="k">Studio 33 presents</span>
+    <h2><span dir="ltr">ATTRITO</span></h2>
+    <span class="d">Sunday 13 December, from 3 pm</span>
+    <p>History, music, theatre, photography and writing, in Italian. Free entry, registration required for each slot.</p>
+    <a class="cta" href="https://calendly.com/studio33trastevere/attrito" target="_blank" rel="noopener">Book your slot</a>
+  </div>
+</section>
+<script>if(Date.now()>=Date.parse('2026-12-14T00:00:00+01:00'))document.getElementById('s33-attrito').remove();</script>
+<!-- /s33-attrito -->
   <div class="hero-slider">
     <div class="hero-track" id="heroTrack">
       <div class="hslide" id="heroSlide0"></div>
