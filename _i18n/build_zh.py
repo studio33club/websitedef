@@ -1,0 +1,302 @@
+#!/usr/bin/env python3
+"""
+Genera le pagine cinesi (zh-Hans) statiche e indicizzabili in /zh/ a partire dalle pagine italiane.
+
+Uso (dalla cartella del sito):   python3 _i18n/build_zh.py
+Rilanciarlo dopo ogni modifica alle 5 pagine italiane tradotte: le pagine /zh/ vengono rigenerate.
+Le stringhe senza traduzione vengono elencate a fine esecuzione (restano nel testo italiano).
+"""
+import json, os, posixpath, re, sys
+
+
+def urljoin(page_path, rel):
+    """Risolve un percorso relativo rispetto alla pagina, restituendo un percorso dalla radice (mai sopra /)."""
+    m = re.match(r'([^?#]*)(.*)$', rel)
+    path, tail = m.group(1), m.group(2)
+    if path == '':
+        return page_path + tail
+    base = page_path if page_path.endswith('/') else posixpath.dirname(page_path) + '/'
+    out = posixpath.normpath(posixpath.join(base, path))
+    while out.startswith('/..'):
+        out = out[3:] or '/'
+    if not out.startswith('/'):
+        out = '/' + out
+    if (path.endswith('/') or path in ('.', '..')) and not out.endswith('/'):
+        out += '/'
+    return out + tail
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+
+from langgroups import find_groups
+import zh_part1, zh_part2, zh_part3
+from zh_extra import PAGES, META, CRUMB, ATTR, JSONLD, WA, REVIEWS, TEXT
+
+SITE = 'https://studio33club.com'
+SRC = {k: os.path.join(ROOT, it.strip('/'), 'index.html') if it != '/' else os.path.join(ROOT, 'index.html')
+       for k, (it, zh) in PAGES.items()}
+
+# memoria di traduzione: testo italiano (normalizzato) -> cinese
+def norm(s):
+    return ' '.join(s.split())
+
+SOURCE = json.load(open(os.path.join(HERE, 'zh_source.json'), encoding='utf-8'))
+_keys = list(SOURCE.keys())
+TM = {}
+for part in (zh_part1.T, zh_part2.T, zh_part3.T):
+    for i, zh in part.items():
+        TM[norm(_keys[i])] = zh
+
+# titoli dei video YouTube nella griglia della home (indici 23-47): titoli propri, restano in originale
+for _i in range(23, 48):
+    TM.setdefault(norm(_keys[_i]), _keys[_i].strip())
+
+missing = {}
+
+ZH_CSS = '''
+<style id="s33-zh">
+/* ── versione cinese (generata da _i18n/build_zh.py) ── */
+body.lang-zh [data-lang="zh"]{display:inline}
+:root{
+  --fd:'Inter',"PingFang SC","Hiragino Sans GB","Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --fb:'Inter',"PingFang SC","Hiragino Sans GB","Noto Sans SC","Source Han Sans SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+body.lang-zh em, body.lang-zh i{font-style:normal!important}
+body.lang-zh{line-break:strict;word-break:normal}
+.nav-lang a,.drawer-lang a{color:inherit;text-decoration:none;cursor:pointer;transition:color .2s}
+.nav-lang a{padding:.1rem .3rem;border-bottom:.5px solid transparent}
+.nav-lang a:hover,.drawer-lang a:hover{color:var(--w)}
+.nav-lang span[data-code="zh"],.drawer-lang span[data-code="zh"]{letter-spacing:.08em}
+</style>
+'''
+
+
+def is_relative(u):
+    return not re.match(r'^(?:[a-z][a-z0-9+.-]*:|//|/|#|\{|\$)', u, re.I) and u.strip() != ''
+
+
+def absolutize(html, page_url):
+    """Converte i percorsi relativi in percorsi assoluti dalla radice (/foto.jpg, /privacy/)."""
+    def fix(u):
+        return urljoin(page_url, u) if is_relative(u) else u
+
+    def attr_sub(m):
+        return '%s="%s"' % (m.group(1), fix(m.group(2)))
+    html = re.sub(r'\b(href|src|data-bg|data-src|poster|action)="([^"]*)"', attr_sub, html)
+
+    def url_sub(m):
+        q, u = m.group(1), m.group(2)
+        return 'url(%s%s%s)' % (q, fix(u), q)
+    html = re.sub(r'''url\((['"]?)([^)'"]+)\1\)''', url_sub, html)
+
+    # stringhe nei <script>: './foto.jpg' e '../foto.jpg' -> '/foto.jpg'
+    def script_sub(m):
+        body = re.sub(r'''(['"])(\.\.?/)(?=[\w-])''', lambda mm: mm.group(1) + urljoin(page_url, mm.group(2)), m.group(2))
+        return m.group(1) + body + m.group(3)
+    html = re.sub(r'(<script\b[^>]*>)(.*?)(</script>)', script_sub, html, flags=re.S)
+    return html
+
+
+def link_zh_pages(html):
+    """I link verso pagine che hanno una versione cinese puntano a /zh/…"""
+    for k, (it, zh) in PAGES.items():
+        if it == '/':
+            html = re.sub(r'href="/(#[^"]*)?"', lambda m: 'href="/zh/%s"' % (m.group(1) or ''), html)
+            html = html.replace('href="/index.html"', 'href="/zh/"')
+        else:
+            html = re.sub(r'href="%s(#[^"]*)?"' % re.escape(it), lambda m, zh=zh: 'href="%s%s"' % (zh, m.group(1) or ''), html)
+    return html
+
+
+def translate_groups(html, page):
+    groups = find_groups(html)
+    for g in reversed(groups):
+        it = g['items'].get('it')
+        if it is None:
+            continue
+        key = norm(it)
+        zh = TM.get(key)
+        if zh is None:
+            zh = it.strip()
+            if re.search(r'[A-Za-zÀ-ÿ]{3,}', re.sub(r'<[^>]+>', '', zh)):
+                missing.setdefault(key, set()).add(page)
+        new = '<%s%sdata-lang="zh"%s>%s</%s>' % (g['tag'], g['a1'], g['a2'], zh, g['tag'])
+        html = html[:g['start']] + new + html[g['end']:]
+    return html
+
+
+def translate_attrs(html):
+    def sub(m):
+        name, val = m.group(1), m.group(2)
+        if val in ATTR:
+            return '%s="%s"' % (name, ATTR[val])
+        mm = re.match(r'In collaborazione con (.+)$', val)
+        if mm:
+            return '%s="与 %s 合作"' % (name, mm.group(1))
+        return m.group(0)
+    body_start = html.find('<body')
+    head, body = html[:body_start], html[body_start:]
+    body = re.sub(r'\b(alt|aria-label|placeholder|title)="([^"]+)"', sub, body)
+    return head + body
+
+
+def translate_text(html):
+    """Etichette in testo semplice fuori dagli script (es. voci di menu uguali in tutte le lingue)."""
+    body_start = html.find('<body')
+    head, body = html[:body_start], html[body_start:]
+    parts = re.split(r'(<script\b.*?</script>|<style\b.*?</style>)', body, flags=re.S)
+    for i in range(0, len(parts), 2):
+        for it, zh in TEXT.items():
+            parts[i] = parts[i].replace('>' + it + '<', '>' + zh + '<')
+    return head + ''.join(parts)
+
+
+def set_meta(html, page):
+    it_url, zh_url = PAGES[page]
+    m = META[page]
+    full_zh, full_it = SITE + zh_url, SITE + it_url
+    esc = lambda s: s.replace('&', '&amp;').replace('"', '&quot;')
+    html = re.sub(r'<html lang="[^"]*">', '<html lang="zh-Hans">', html, count=1)
+    html = re.sub(r'<title>.*?</title>', '<title>%s</title>' % m['title'], html, count=1, flags=re.S)
+    for sel, val in (('name="description"', m['desc']), ('property="og:title"', m['title']),
+                     ('property="og:description"', m['desc']), ('name="twitter:title"', m['title']),
+                     ('name="twitter:description"', m['desc']), ('property="og:image:alt"', m['img_alt']),
+                     ('property="og:url"', full_zh), ('property="og:locale"', 'zh_CN')):
+        html = re.sub(r'(<meta %s content=")[^"]*(")' % re.escape(sel), lambda mm: mm.group(1) + esc(val) + mm.group(2), html, count=1)
+    # og:locale:alternate per le altre lingue
+    html = html.replace('<meta property="og:locale" content="zh_CN">',
+                        '<meta property="og:locale" content="zh_CN">\n<meta property="og:locale:alternate" content="it_IT">', 1)
+    # hreflang + canonical
+    html = re.sub(r'(?:<link rel="alternate" hreflang="[^"]+" href="[^"]*">\s*)+', '', html)
+    html = re.sub(r'<link rel="canonical" href="[^"]*">',
+                  '\n'.join(['<link rel="alternate" hreflang="%s" href="%s">' % (l, full_it) for l in ('it', 'en', 'es', 'fr')] +
+                            ['<link rel="alternate" hreflang="zh-Hans" href="%s">' % full_zh,
+                             '<link rel="alternate" hreflang="x-default" href="%s">' % full_it,
+                             '<link rel="canonical" href="%s">' % full_zh]), html, count=1)
+    return html
+
+
+def jsonld(html, page):
+    it_url, zh_url = PAGES[page]
+    meta = META[page]
+
+    def tr(x, key=None, parent=None):
+        if isinstance(x, dict):
+            t = x.get('@type')
+            out = {}
+            for k, v in x.items():
+                if t == 'PostalAddress':
+                    out[k] = v; continue
+                out[k] = tr(v, k, x)
+            if 'knowsLanguage' in out and 'zh' not in out['knowsLanguage']:
+                out['knowsLanguage'] = out['knowsLanguage'] + ['zh']
+            if t == 'WebSite':
+                out['inLanguage'] = ['it', 'en', 'es', 'fr', 'zh-Hans']
+            if t == 'ListItem':
+                url = out.get('item', '')
+                for kk, (iu, zu) in PAGES.items():
+                    if url == SITE + iu:
+                        out['item'] = SITE + zu
+                        out['name'] = CRUMB[kk]
+            return out
+        if isinstance(x, list):
+            return [tr(v, key, parent) for v in x]
+        if isinstance(x, str) and key in ('name', 'description', 'text'):
+            if x in JSONLD:
+                return JSONLD[x]
+            if re.search(r'[a-z]{4,}', x) and x not in ('Studio 33', 'Studio 33 Trastevere', 'Hi-End Audio', 'Home', 'Location'):
+                missing.setdefault('[json-ld] ' + x, set()).add(page)
+        return x
+
+    def sub(m):
+        d = json.loads(m.group(1))
+        d = tr(d)
+        if isinstance(d, dict) and '@graph' in d:
+            d['@graph'].append({
+                '@type': 'WebPage', '@id': SITE + zh_url + '#webpage', 'url': SITE + zh_url,
+                'name': meta['title'], 'description': meta['desc'], 'inLanguage': 'zh-Hans',
+                'isPartOf': {'@id': SITE + '/#website'}, 'about': {'@id': SITE + '/#business'},
+                'translationOfWork': {'@id': SITE + it_url},
+            })
+        return '<script type="application/ld+json">\n' + json.dumps(d, ensure_ascii=False, indent=1) + '\n</script>'
+    return re.sub(r'<script type="application/ld\+json">(.*?)</script>', sub, html, flags=re.S)
+
+
+def lang_switcher(html, page):
+    it_url = PAGES[page][0]
+    links = ''.join('<a href="%s?lang=%s" hreflang="%s" lang="%s">%s</a>\n      ' % (it_url, l, l, l, l.upper())
+                    for l in ('it', 'en', 'es', 'fr'))
+    zh = '<span class="active" data-code="zh" lang="zh-Hans">中文</span>'
+    html = re.sub(r'(<div class="nav-lang"[^>]*>).*?(</div>)',
+                  lambda m: m.group(1) + '\n      ' + links + zh + '\n    ' + m.group(2), html, count=1, flags=re.S)
+    html = re.sub(r'(<div class="drawer-lang">).*?(</div>)',
+                  lambda m: m.group(1) + '\n    ' + links + zh + '\n  ' + m.group(2), html, count=1, flags=re.S)
+    html = html.replace("document.documentElement.lang = lang;", "document.documentElement.lang = (lang === 'zh' ? 'zh-Hans' : lang);")
+    html = html.replace("s.classList.toggle('active', s.textContent.trim().toLowerCase() === lang);",
+                        "s.classList.toggle('active', (s.getAttribute('data-code') || s.textContent.trim().toLowerCase()) === lang);")
+    return html
+
+
+def scripts(html, page):
+    # niente redirect "sessione cinese -> /zh/" dentro le pagine cinesi (eviterebbe un loop)
+    html = re.sub(r"\n\s*else if\(saved === 'zh'[^\n]*", '', html)
+    # lingua fissa: cinese
+    n = html.count("setLang(lang || 'it');")
+    assert n == 1, (page, 'setLang init', n)
+    html = html.replace("setLang(lang || 'it');", "setLang('zh');")
+    # messaggi WhatsApp precompilati
+    for fr, cat in (("fr: 'Bonjour ! Je voudrais des informations sur Studio 33.'", 'generic'),
+                    ("fr: 'Bonjour, je voudrais des informations sur la location de Studio 33.'", 'location'),
+                    ("fr: 'Bonjour, je voudrais des informations sur le Cours DJ & Production qui débute le 3 mars à Studio 33.'", 'dj')):
+        html = html.replace(fr, fr + ",\n    zh: '" + WA[cat] + "'")
+    # esperienze: meta dinamici e recensioni
+    html = html.replace('var m = S33_META[lang] || S33_META.it;', 'var m = S33_META[lang]; if(!m) return;')
+    if 'var pool = ' in html:
+        m = re.search(r'var pool = (\[.*?\]);\n', html)
+        pool = json.loads(m.group(1))
+        for r in pool:
+            city, q = REVIEWS[r['name']]
+            r['q']['zh'] = q
+            if r.get('city'):
+                r['city']['zh'] = city
+        html = html[:m.start(1)] + json.dumps(pool, ensure_ascii=False) + html[m.end(1):]
+        html = html.replace("var langs = ['it','en','es','fr'];", "var langs = ['zh'];")
+    return html
+
+
+def forms(html):
+    # segnala nelle email di Formspree che la richiesta arriva dalla versione cinese
+    hidden = '<input type="hidden" name="lingua" value="中文 · versione cinese del sito">'
+    return re.sub(r'(<form\b[^>]*id="(?:bookingForm|expForm)"[^>]*>)', lambda m: m.group(1) + '\n' + hidden, html)
+
+
+def build(page):
+    it_url, zh_url = PAGES[page]
+    html = open(SRC[page], encoding='utf-8').read()
+    html = translate_groups(html, page)
+    html = translate_attrs(html)
+    html = translate_text(html)
+    html = set_meta(html, page)
+    html = jsonld(html, page)
+    html = absolutize(html, it_url)
+    html = link_zh_pages(html)
+    html = lang_switcher(html, page)
+    html = scripts(html, page)
+    html = forms(html)
+    html = html.replace('<body class="lang-it">', '<body class="lang-zh">', 1)
+    html = html.replace('</head>', ZH_CSS + '</head>', 1)
+    html = re.sub(r'^<!-- (.*?) -->', r'<!-- \1 · VERSIONE CINESE generata da _i18n/build_zh.py: non modificare a mano -->', html, count=1)
+    out = os.path.join(ROOT, zh_url.strip('/'), 'index.html')
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, 'w', encoding='utf-8').write(html)
+    return out
+
+
+if __name__ == '__main__':
+    for p in PAGES:
+        print('ok', os.path.relpath(build(p), ROOT))
+    if missing:
+        print('\nTesti senza traduzione (rimasti in italiano):')
+        for k, v in missing.items():
+            print(' -', ', '.join(sorted(v)), '|', k[:110])

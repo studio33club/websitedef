@@ -2,3 +2,8 @@ User-agent: *
 Allow: /
 
 Sitemap: https://studio33club.com/sitemap.xml
+
+# Versione cinese (/zh/): motori di ricerca cinesi esplicitamente consentiti
+User-agent: Baiduspider
+User-agent: PetalBot
+Allow: /

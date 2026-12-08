@@ -1,0 +1,31 @@
+# Studio 33
+
+> Studio 33 is a location, production house and independent creative hub in Trastevere, Rome (Via della Paglia 33a, 00153 Roma, Italy). A 250 m² former photography studio, active since the 1980s and fully renovated in 2019, with a hi-end audio listening room (Oswalds Mill Audio), a collection of over 6,000 vinyl records, an in-house broadcast-quality production studio, 4K laser projection and a space for corporate events, shootings and cultural experiences.
+
+The site is in Italian, English, Spanish and French (language switch on the same URL) and has a Simplified Chinese version under /zh/.
+
+## Main pages
+- [Home](https://studio33club.com/): overview of Studio 33 — location, production, hi-end audio, team, clients, video reel.
+- [Location & events](https://studio33club.com/location/): 250 m² venue in Trastevere for corporate events, product launches, exhibitions, private evenings, photo and video shootings. Up to 100 people standing or 70 seated; hi-end audio, 4K laser projection on a 12 m² screen, Blackmagic ATEM video control room, 16 kW power, 4.5 m ceiling.
+- [Production](https://studio33club.com/produzione/): corporate videos, music videos, branded content, video podcasts and interviews; from pre-production to final master, audio branding and 4K live streaming.
+- [Hi-End Audio](https://studio33club.com/hi-end-audio/): listening sessions on an Oswalds Mill Audio system (horn loudspeakers, tube amplifiers), Pass Labs and Accuphase amplifiers, over 6,000 records and original master tapes. Free demo by appointment.
+- [Experiences](https://studio33club.com/esperienze/): cultural experiences in Rome — Italian cinema soundtracks heard on hi-fi (Airbnb Experience, rated 5.0), a first time in a recording studio for teenagers (11–16), Art Learning and Art Walking with Francesco Cascino.
+- [Education](https://studio33club.com/formazione/): DJ and music production course with Accademia Italiana DJ (edition 39, from 3 March 2027), L'Accordatura · Management by Music, and the Tékhne music therapy school.
+- [L'Accordatura](https://studio33club.com/accordatura/): executive course for managers and entrepreneurs, learning management from music.
+- [Works](https://studio33club.com/works/) and [Projects](https://studio33club.com/lavori/): commercials, reels, live sessions and productions made at Studio 33.
+- [Press](https://studio33club.com/resonance/): press coverage (Monocle, Il Foglio, Il Messaggero and others) and press kit.
+- [Contact & booking](https://studio33club.com/contatti/): booking form for spaces, listening sessions and events; reply within 48 hours.
+
+## 中文页面 (Simplified Chinese)
+- [首页](https://studio33club.com/zh/): Studio 33 简介——罗马特拉斯提弗列的场地、制作公司与独立创意中心。
+- [场地与活动](https://studio33club.com/zh/location/): 企业活动、发布会、展览、私人晚会与拍摄场地，250 平方米。
+- [高端音响](https://studio33club.com/zh/hi-end-audio/): Oswalds Mill Audio 聆听室，6,000 多张黑胶唱片，可预约免费试听。
+- [体验](https://studio33club.com/zh/esperienze/): 聆听意大利电影原声、青少年录音棚体验、艺术学习与艺术漫步。
+- [联系与预订](https://studio33club.com/zh/contatti/): 预订表单，48 小时内回复。
+
+## Contact
+- Address: Via della Paglia 33a, 00153 Roma (Trastevere), Italy
+- Phone / WhatsApp: +39 334 702 9456
+- Email: shout@studio33club.com
+- Instagram: https://www.instagram.com/studio33trastevere/
+- YouTube: https://www.youtube.com/@studio33trastevere
