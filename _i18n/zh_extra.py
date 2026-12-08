@@ -164,3 +164,6 @@ TEXT = {
     'Email': '邮箱',
     'Privacy Policy': '隐私政策',
 }
+
+# title delle immagini «In collaborazione con X»
+COLLAB = '与 %s 合作'

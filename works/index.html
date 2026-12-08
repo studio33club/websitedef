@@ -1262,6 +1262,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
  {"@type":"ListItem","position":2,"name":"Works","item":"https://studio33club.com/works/"}]}
 </script>
 <style id="s33-zh-link">.nav-lang a.s33-zh,.drawer-lang a.s33-zh{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-zh{padding:.1rem .3rem}.nav-lang a.s33-zh:hover,.drawer-lang a.s33-zh:hover{color:var(--w)}</style>
+<style id="s33-ja-link">.nav-lang a.s33-ja,.drawer-lang a.s33-ja{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-ja{padding:.1rem .3rem}.nav-lang a.s33-ja:hover,.drawer-lang a.s33-ja:hover{color:var(--w)}</style>
 </head>
 <body class="lang-it">
 
@@ -1327,6 +1328,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
       <span onclick="setLang('es')">ES</span>
       <span onclick="setLang('fr')">FR</span>
       <a class="s33-zh" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <a class="s33-ja" href="/ja/" hreflang="ja" lang="ja">日本語</a>
     </div>
     <!-- Burger button (solo mobile) -->
     <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false" onclick="toggleBurger()">
@@ -1362,6 +1364,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
     <span onclick="setLang('es')">ES</span>
     <span onclick="setLang('fr')">FR</span>
       <a class="s33-zh" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <a class="s33-ja" href="/ja/" hreflang="ja" lang="ja">日本語</a>
   </div>
 </div>
 <div class="nav-overlay" id="navOverlay" onclick="closeDrawer()"></div>
@@ -1839,6 +1842,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
       var saved = sessionStorage.getItem('s33lang');
       if(['it','en','es','fr'].indexOf(saved) >= 0) lang = saved;
       else if(saved === 'zh') lang = 'en';
+      else if(saved === 'ja') lang = 'en';
     } catch(e) {}
   }
   setLang(lang || 'it');

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-Collega le pagine italiane alla versione cinese (idempotente: si può rilanciare).
-- aggiunge «中文» al selettore lingua (desktop e menu mobile) di tutte le pagine
-- aggiunge hreflang zh-Hans alle pagine che hanno una versione /zh/
-- se il visitatore arriva dalla versione cinese (sessionStorage s33lang = 'zh'):
-  pagine con versione cinese -> redirect a /zh/…, le altre -> mostrate in inglese
+Collega le pagine italiane alle versioni tradotte (/zh/, /ja/ …). Idempotente: si può rilanciare.
+Per ogni lingua in langs.LANGS non ancora presente in una pagina:
+- aggiunge la voce (es. «中文», «日本語») al selettore lingua (desktop e menu mobile)
+- aggiunge hreflang alle pagine che hanno la versione tradotta
+- se il visitatore arriva da una versione tradotta (sessionStorage s33lang = codice):
+  pagine tradotte -> redirect a /<codice>/…, le altre -> mostrate in inglese
 Uso:  python3 _i18n/patch_it.py
 """
 import os, re, sys
@@ -12,55 +13,59 @@ import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from zh_extra import PAGES
+from langs import LANGS, PAGES, lang_url
 
 SITE = 'https://studio33club.com'
-ZH_OF = {it: zh for it, zh in PAGES.values()}
+TRANSLATED = set(PAGES.values())
 
-CSS = ('<style id="s33-zh-link">.nav-lang a.s33-zh,.drawer-lang a.s33-zh{color:inherit;text-decoration:none;cursor:pointer;'
-       'letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-zh{padding:.1rem .3rem}'
-       '.nav-lang a.s33-zh:hover,.drawer-lang a.s33-zh:hover{color:var(--w)}</style>\n')
+
+def css(code):
+    return ('<style id="s33-%(c)s-link">.nav-lang a.s33-%(c)s,.drawer-lang a.s33-%(c)s{color:inherit;text-decoration:none;cursor:pointer;'
+            'letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-%(c)s{padding:.1rem .3rem}'
+            '.nav-lang a.s33-%(c)s:hover,.drawer-lang a.s33-%(c)s:hover{color:var(--w)}</style>\n') % {'c': code}
 
 
 def pages():
     yield '/', os.path.join(ROOT, 'index.html')
     for d in sorted(os.listdir(ROOT)):
         f = os.path.join(ROOT, d, 'index.html')
-        if d in ('zh', '_i18n', '_guide', 'src') or d.startswith('.') or not os.path.isfile(f):
+        if d in LANGS or d in ('_i18n', '_guide', 'src') or d.startswith('.') or not os.path.isfile(f):
             continue
         yield '/%s/' % d, f
 
 
-def patch(url, path):
+def patch(url, path, code):
     s = open(path, encoding='utf-8').read()
-    if 'id="s33-zh-link"' in s:
-        return 'già fatto'
-    zh = ZH_OF.get(url, '/zh/')
-    link = '<a class="s33-zh" href="%s" hreflang="zh-Hans" lang="zh-Hans">中文</a>' % zh
+    if 'class="s33-%s"' % code in s:
+        return None
+    L = LANGS[code]
+    target = lang_url(code, url) if url in TRANSLATED else lang_url(code, '/')
+    link = '<a class="s33-%s" href="%s" hreflang="%s" lang="%s">%s</a>' % (code, target, L['hreflang'], L['html'], L['label'])
     n = 0
     for cls in ('nav-lang', 'drawer-lang'):
-        s, k = re.subn(r'(<div class="%s"[^>]*>.*?<span onclick="setLang\(\'fr\'\)">FR</span>)' % cls,
-                       lambda m: m.group(1) + '\n      ' + link, s, count=1, flags=re.S)
+        s, k = re.subn(r'(<div class="%s"[^>]*>.*?)(\s*</div>)' % cls,
+                       lambda m: m.group(1) + '\n      ' + link + m.group(2), s, count=1, flags=re.S)
         n += k
     assert n == 2, (url, 'selettore', n)
-    # redirect / fallback per chi arriva dalla versione cinese
-    old = "if(['it','en','es','fr'].indexOf(saved) >= 0) lang = saved;"
-    assert s.count(old) == 1, (url, 'init')
-    if url in ZH_OF:
-        new = old + "\n      else if(saved === 'zh' && !qp){ location.replace('%s' + location.hash); return; }" % zh
+    # redirect / fallback per chi arriva da una versione tradotta
+    init = re.compile(r"(if\(\['it','en','es','fr'\]\.indexOf\(saved\) >= 0\) lang = saved;(?:\n\s*else if\(saved === '[a-z]{2}'[^\n]*)*)")
+    assert len(init.findall(s)) == 1, (url, 'init')
+    if url in TRANSLATED:
+        extra = "\n      else if(saved === '%s' && !qp){ location.replace('%s' + location.hash); return; }" % (code, target)
     else:
-        new = old + "\n      else if(saved === 'zh') lang = 'en';"
-    s = s.replace(old, new)
+        extra = "\n      else if(saved === '%s') lang = 'en';" % code
+    s = init.sub(lambda m: m.group(1) + extra, s)
     # hreflang
-    if url in ZH_OF:
+    if url in TRANSLATED:
         x = '<link rel="alternate" hreflang="x-default"'
         assert s.count(x) == 1, (url, 'x-default')
-        s = s.replace(x, '<link rel="alternate" hreflang="zh-Hans" href="%s%s">\n%s' % (SITE, zh, x))
-    s = s.replace('</head>', CSS + '</head>', 1)
+        s = s.replace(x, '<link rel="alternate" hreflang="%s" href="%s%s">\n%s' % (L['hreflang'], SITE, target, x))
+    s = s.replace('</head>', css(code) + '</head>', 1)
     open(path, 'w', encoding='utf-8').write(s)
-    return 'ok' + (' + hreflang zh' if url in ZH_OF else '')
+    return code + (' + hreflang' if url in TRANSLATED else '')
 
 
 if __name__ == '__main__':
     for url, path in pages():
-        print('%-16s %s' % (url, patch(url, path)))
+        done = [r for r in (patch(url, path, c) for c in LANGS) if r]
+        print('%-16s %s' % (url, ', '.join(done) or 'già aggiornata'))

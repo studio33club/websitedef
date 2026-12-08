@@ -2,7 +2,7 @@
 
 > Studio 33 is a location, production house and independent creative hub in Trastevere, Rome (Via della Paglia 33a, 00153 Roma, Italy). A 250 m² former photography studio, active since the 1980s and fully renovated in 2019, with a hi-end audio listening room (Oswalds Mill Audio), a collection of over 6,000 vinyl records, an in-house broadcast-quality production studio, 4K laser projection and a space for corporate events, shootings and cultural experiences.
 
-The site is in Italian, English, Spanish and French (language switch on the same URL) and has a Simplified Chinese version under /zh/.
+The site is in Italian, English, Spanish and French (language switch on the same URL) and has a Simplified Chinese version under /zh/ and a Japanese version under /ja/.
 
 ## Main pages
 - [Home](https://studio33club.com/): overview of Studio 33 — location, production, hi-end audio, team, clients, video reel.
@@ -22,6 +22,13 @@ The site is in Italian, English, Spanish and French (language switch on the same
 - [高端音响](https://studio33club.com/zh/hi-end-audio/): Oswalds Mill Audio 聆听室，6,000 多张黑胶唱片，可预约免费试听。
 - [体验](https://studio33club.com/zh/esperienze/): 聆听意大利电影原声、青少年录音棚体验、艺术学习与艺术漫步。
 - [联系与预订](https://studio33club.com/zh/contatti/): 预订表单，48 小时内回复。
+
+## 日本語ページ (Japanese)
+- [ホーム](https://studio33club.com/ja/): Studio 33 の紹介 — ローマ・トラステヴェレのロケーション、制作会社、独立したクリエイティブ・ハブ。
+- [ロケーション・イベント](https://studio33club.com/ja/location/): 企業イベント、発表会、展覧会、プライベート・パーティー、撮影のための 250㎡のスペース。
+- [ハイエンド・オーディオ](https://studio33club.com/ja/hi-end-audio/): Oswalds Mill Audio のリスニングルーム、6,000 枚以上のレコード、無料デモは予約制。
+- [体験](https://studio33club.com/ja/esperienze/): イタリア映画のサウンドトラックを聴く体験、子ども向けのはじめてのスタジオ、アート・ラーニングとアート・ウォーキング。
+- [お問い合わせ・ご予約](https://studio33club.com/ja/contatti/): 予約フォーム、48 時間以内に返信。
 
 ## Contact
 - Address: Via della Paglia 33a, 00153 Roma (Trastevere), Italy
