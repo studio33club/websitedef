@@ -53,6 +53,7 @@ oaiq("init",{pixelId:"H7YDBVeUQvSegxjwnswVgT"});
 <link rel="alternate" hreflang="fr" href="https://studio33club.com/esperienze/">
 <link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/esperienze/">
 <link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/esperienze/">
+<link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/esperienze/">
 <link rel="alternate" hreflang="x-default" href="https://studio33club.com/esperienze/">
 <link rel="canonical" href="https://studio33club.com/esperienze/">
 <link rel="preconnect" href="https://rsms.me">
@@ -1267,6 +1268,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
 </script>
 <style id="s33-zh-link">.nav-lang a.s33-zh,.drawer-lang a.s33-zh{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-zh{padding:.1rem .3rem}.nav-lang a.s33-zh:hover,.drawer-lang a.s33-zh:hover{color:var(--w)}</style>
 <style id="s33-ja-link">.nav-lang a.s33-ja,.drawer-lang a.s33-ja{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-ja{padding:.1rem .3rem}.nav-lang a.s33-ja:hover,.drawer-lang a.s33-ja:hover{color:var(--w)}</style>
+<style id="s33-hi-link">.nav-lang a.s33-hi,.drawer-lang a.s33-hi{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-hi{padding:.1rem .3rem}.nav-lang a.s33-hi:hover,.drawer-lang a.s33-hi:hover{color:var(--w)}</style>
 </head>
 <body class="lang-it">
 
@@ -1333,6 +1335,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
       <span onclick="setLang('fr')">FR</span>
       <a class="s33-zh" href="/zh/esperienze/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
       <a class="s33-ja" href="/ja/esperienze/" hreflang="ja" lang="ja">日本語</a>
+      <a class="s33-hi" href="/hi/esperienze/" hreflang="hi" lang="hi">हिन्दी</a>
     </div>
     <!-- Burger button (solo mobile) -->
     <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false" onclick="toggleBurger()">
@@ -1369,6 +1372,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
     <span onclick="setLang('fr')">FR</span>
       <a class="s33-zh" href="/zh/esperienze/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
       <a class="s33-ja" href="/ja/esperienze/" hreflang="ja" lang="ja">日本語</a>
+      <a class="s33-hi" href="/hi/esperienze/" hreflang="hi" lang="hi">हिन्दी</a>
   </div>
 </div>
 <div class="nav-overlay" id="navOverlay" onclick="closeDrawer()"></div>
@@ -2229,6 +2233,7 @@ document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeDraw
       if(['it','en','es','fr'].indexOf(saved) >= 0) lang = saved;
       else if(saved === 'zh' && !qp){ location.replace('/zh/esperienze/' + location.hash); return; }
       else if(saved === 'ja' && !qp){ location.replace('/ja/esperienze/' + location.hash); return; }
+      else if(saved === 'hi' && !qp){ location.replace('/hi/esperienze/' + location.hash); return; }
     } catch(e) {}
   }
   setLang(lang || 'it');

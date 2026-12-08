@@ -96,7 +96,7 @@ def absolutize(html, page_url):
 
     def attr_sub(m):
         return '%s="%s"' % (m.group(1), fix(m.group(2)))
-    html = re.sub(r'\b(href|src|data-bg|data-src|poster|action)="([^"]*)"', attr_sub, html)
+    html = re.sub(r'\b(href|src|data-bg|data-bg-m|data-src|poster|action)="([^"]*)"', attr_sub, html)
 
     def url_sub(m):
         q, u = m.group(1), m.group(2)

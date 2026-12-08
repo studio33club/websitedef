@@ -2,7 +2,7 @@
 
 > Studio 33 is a location, production house and independent creative hub in Trastevere, Rome (Via della Paglia 33a, 00153 Roma, Italy). A 250 m² former photography studio, active since the 1980s and fully renovated in 2019, with a hi-end audio listening room (Oswalds Mill Audio), a collection of over 6,000 vinyl records, an in-house broadcast-quality production studio, 4K laser projection and a space for corporate events, shootings and cultural experiences.
 
-The site is in Italian, English, Spanish and French (language switch on the same URL) and has a Simplified Chinese version under /zh/ and a Japanese version under /ja/.
+The site is in Italian, English, Spanish and French (language switch on the same URL) and has a Simplified Chinese version under /zh/, a Japanese version under /ja/ and a Hindi version under /hi/.
 
 ## Main pages
 - [Home](https://studio33club.com/): overview of Studio 33 — location, production, hi-end audio, team, clients, video reel.
@@ -29,6 +29,13 @@ The site is in Italian, English, Spanish and French (language switch on the same
 - [ハイエンド・オーディオ](https://studio33club.com/ja/hi-end-audio/): Oswalds Mill Audio のリスニングルーム、6,000 枚以上のレコード、無料デモは予約制。
 - [体験](https://studio33club.com/ja/esperienze/): イタリア映画のサウンドトラックを聴く体験、子ども向けのはじめてのスタジオ、アート・ラーニングとアート・ウォーキング。
 - [お問い合わせ・ご予約](https://studio33club.com/ja/contatti/): 予約フォーム、48 時間以内に返信。
+
+## हिन्दी पेज (Hindi)
+- [होम](https://studio33club.com/hi/): Studio 33 का परिचय — रोम के त्रास्तेवेरे में लोकेशन, प्रोडक्शन हाउस और स्वतंत्र क्रिएटिव हब।
+- [लोकेशन और इवेंट](https://studio33club.com/hi/location/): कॉर्पोरेट इवेंट, लॉन्च, प्रदर्शनियों, निजी शामों और शूट के लिए 250 वर्ग मीटर की जगह।
+- [हाई-एंड ऑडियो](https://studio33club.com/hi/hi-end-audio/): Oswalds Mill Audio लिसनिंग रूम, 6,000 से ज़्यादा विनाइल रिकॉर्ड, अपॉइंटमेंट पर मुफ़्त डेमो।
+- [अनुभव](https://studio33club.com/hi/esperienze/): इतालवी फ़िल्मों के साउंडट्रैक सुनना, किशोरों के लिए पहली बार स्टूडियो में, आर्ट लर्निंग और आर्ट वॉकिंग।
+- [संपर्क और बुकिंग](https://studio33club.com/hi/contatti/): बुकिंग फ़ॉर्म, 48 घंटों के भीतर जवाब।
 
 ## Contact
 - Address: Via della Paglia 33a, 00153 Roma (Trastevere), Italy

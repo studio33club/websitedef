@@ -1,5 +1,5 @@
 # Studio 33 · robots.txt
-# Motori di ricerca e assistenti AI: consentiti (anche Baidu e Huawei per la versione cinese /zh/).
+# Motori di ricerca e assistenti AI: consentiti (anche Baidu e Huawei per la versione cinese /zh/; versioni /ja/ e /hi/ incluse).
 # Addestramento di modelli AI: non consentito.
 
 User-agent: *

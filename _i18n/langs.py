@@ -15,6 +15,10 @@ LANGS = {
     'ja': dict(html='ja', hreflang='ja', label='日本語', locale='ja_JP', name_it='versione giapponese',
                fonts='"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic","Meiryo"',
                css='body.lang-ja h1,body.lang-ja h2,body.lang-ja h3{word-break:auto-phrase}'),
+    'hi': dict(html='hi', hreflang='hi', label='हिन्दी', locale='hi_IN', name_it='versione hindi',
+               fonts='"Kohinoor Devanagari","Noto Sans Devanagari","Nirmala UI","Mangal"',
+               # la spaziatura fra lettere spezza la linea superiore (shirorekha) del devanagari
+               css='body.lang-hi *{letter-spacing:normal!important}'),
 }
 
 
