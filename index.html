@@ -757,8 +757,8 @@ blockquote{font-weight:300;letter-spacing:-.02em;line-height:1.35}
 
 /* Hero carosello */
 .hero-slider{position:relative;border-bottom:var(--bds);overflow:hidden}
-#heroSlide0{background-image:url('./home-00-live.jpg')}
-@media(max-width:900px){#heroSlide0{background-image:url('./home-00-live-m.jpg')}}
+#heroSlide0{background-image:url('./home-19.jpg');background-position:60% 25%}
+@media(max-width:900px){#heroSlide0{background-image:url('./home-19-m.jpg')}}
 .hero-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;
   scroll-behavior:smooth;-webkit-overflow-scrolling:touch}
 .hero-track::-webkit-scrollbar{display:none}
@@ -1405,6 +1405,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
   <div class="hero-slider">
     <div class="hero-track" id="heroTrack">
       <div class="hslide" id="heroSlide0"></div>
+      <div class="hslide" data-bg="./home-00-live.jpg" data-bg-m="./home-00-live-m.jpg" style=""></div>
       <div class="hslide" data-bg="./home-01.jpg" data-bg-m="./home-01-m.jpg" style=""></div>
       <div class="hslide" data-bg="./home-09.jpg" data-bg-m="./home-09-m.jpg" style="background-position:center top"></div>
       <div class="hslide" data-bg="./home-03.jpg" data-bg-m="./home-03-m.jpg" style=""></div>
@@ -1452,6 +1453,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
       <button class="hdot" onclick="hgo(11)" aria-label="12"></button>
       <button class="hdot" onclick="hgo(12)" aria-label="13"></button>
       <button class="hdot" onclick="hgo(13)" aria-label="14"></button>
+      <button class="hdot" onclick="hgo(14)" aria-label="15"></button>
     </div>
   </div>
 
