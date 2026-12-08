@@ -2,7 +2,7 @@
 
 > Studio 33 is a location, production house and independent creative hub in Trastevere, Rome (Via della Paglia 33a, 00153 Roma, Italy). A 250 m² former photography studio, active since the 1980s and fully renovated in 2019, with a hi-end audio listening room (Oswalds Mill Audio), a collection of over 6,000 vinyl records, an in-house broadcast-quality production studio, 4K laser projection and a space for corporate events, shootings and cultural experiences.
 
-The site is in Italian, has full English (/en/), Spanish (/es/) and French (/fr/) versions and has a Simplified Chinese version under /zh/, a Japanese version under /ja/ and a Hindi version under /hi/.
+The site is in Italian, has full English (/en/), Spanish (/es/) and French (/fr/) versions and has a Simplified Chinese version under /zh/, a Japanese version under /ja/ a Hindi version under /hi/ and an Arabic version under /ar/.
 
 ## Main pages
 - [Home](https://studio33club.com/): overview of Studio 33 — location, production, hi-end audio, team, clients, video reel.
@@ -66,6 +66,13 @@ The site is in Italian, has full English (/en/), Spanish (/es/) and French (/fr/
 - [हाई-एंड ऑडियो](https://studio33club.com/hi/hi-end-audio/): Oswalds Mill Audio लिसनिंग रूम, 6,000 से ज़्यादा विनाइल रिकॉर्ड, अपॉइंटमेंट पर मुफ़्त डेमो।
 - [अनुभव](https://studio33club.com/hi/esperienze/): इतालवी फ़िल्मों के साउंडट्रैक सुनना, किशोरों के लिए पहली बार स्टूडियो में, आर्ट लर्निंग और आर्ट वॉकिंग।
 - [संपर्क और बुकिंग](https://studio33club.com/hi/contatti/): बुकिंग फ़ॉर्म, 48 घंटों के भीतर जवाब।
+
+## العربية (Arabic)
+- [الرئيسية](https://studio33club.com/ar/)
+- [الموقع والفعاليات](https://studio33club.com/ar/location/)
+- [الصوت عالي الدقة](https://studio33club.com/ar/hi-end-audio/)
+- [التجارب](https://studio33club.com/ar/esperienze/)
+- [التواصل والحجز](https://studio33club.com/ar/contatti/)
 
 ## Contact
 - Address: Via della Paglia 33a, 00153 Roma (Trastevere), Italy

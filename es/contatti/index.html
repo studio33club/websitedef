@@ -55,6 +55,7 @@ oaiq("init",{pixelId:"H7YDBVeUQvSegxjwnswVgT"});
 <link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/contatti/">
 <link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/contatti/">
 <link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/contatti/">
+<link rel="alternate" hreflang="ar" href="https://studio33club.com/ar/contatti/">
 <link rel="alternate" hreflang="x-default" href="https://studio33club.com/contatti/">
 <link rel="canonical" href="https://studio33club.com/es/contatti/">
 <link rel="preconnect" href="https://rsms.me">
@@ -1266,7 +1267,8 @@ body.lang-fr [data-lang="fr"]{display:inline}
     "fr",
     "zh",
     "ja",
-    "hi"
+    "hi",
+    "ar"
    ],
    "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -1332,7 +1334,8 @@ body.lang-fr [data-lang="fr"]{display:inline}
     "fr",
     "zh-Hans",
     "ja",
-    "hi"
+    "hi",
+    "ar"
    ],
    "publisher": {
     "@id": "https://studio33club.com/#business"
@@ -1384,6 +1387,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
 <style id="s33-en-link">.nav-lang a.s33-en,.drawer-lang a.s33-en{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-en{padding:.1rem .3rem}.nav-lang a.s33-en:hover,.drawer-lang a.s33-en:hover{color:var(--w)}</style>
 <style id="s33-es-link">.nav-lang a.s33-es,.drawer-lang a.s33-es{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-es{padding:.1rem .3rem}.nav-lang a.s33-es:hover,.drawer-lang a.s33-es:hover{color:var(--w)}</style>
 <style id="s33-fr-link">.nav-lang a.s33-fr,.drawer-lang a.s33-fr{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-fr{padding:.1rem .3rem}.nav-lang a.s33-fr:hover,.drawer-lang a.s33-fr:hover{color:var(--w)}</style>
+<style id="s33-ar-link">.nav-lang a.s33-ar,.drawer-lang a.s33-ar{color:inherit;text-decoration:none;cursor:pointer;letter-spacing:.08em;transition:color .2s}.nav-lang a.s33-ar{padding:.1rem .3rem}.nav-lang a.s33-ar:hover,.drawer-lang a.s33-ar:hover{color:var(--w)}</style>
 <style id="s33-es">.nav-lang a,.drawer-lang a{color:inherit;text-decoration:none;cursor:pointer;transition:color .2s}.nav-lang a{padding:.1rem .3rem;border-bottom:.5px solid transparent}.nav-lang a:hover,.drawer-lang a:hover{color:var(--w)}</style>
 </head>
 <body class="lang-es">
@@ -1441,6 +1445,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
       <a href="/zh/contatti/" hreflang="zh-Hans" lang="zh-Hans" data-code="zh">中文</a>
       <a href="/ja/contatti/" hreflang="ja" lang="ja" data-code="ja">日本語</a>
       <a href="/hi/contatti/" hreflang="hi" lang="hi" data-code="hi">हिन्दी</a>
+      <a href="/ar/contatti/" hreflang="ar" lang="ar" data-code="ar">العربية</a>
     </div>
     <!-- Burger button (solo mobile) -->
     <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false" onclick="toggleBurger()">
@@ -1470,6 +1475,7 @@ body.lang-fr [data-lang="fr"]{display:inline}
       <a href="/zh/contatti/" hreflang="zh-Hans" lang="zh-Hans" data-code="zh">中文</a>
       <a href="/ja/contatti/" hreflang="ja" lang="ja" data-code="ja">日本語</a>
       <a href="/hi/contatti/" hreflang="hi" lang="hi" data-code="hi">हिन्दी</a>
+      <a href="/ar/contatti/" hreflang="ar" lang="ar" data-code="ar">العربية</a>
   </div>
 </div>
 <div class="nav-overlay" id="navOverlay" onclick="closeDrawer()"></div>
@@ -2322,5 +2328,41 @@ function closeRadio(){
   }catch(e){}
 })();
 </script>
+<!-- s33-langmenu -->
+<style id="s33-langmenu">
+.nav-lang.s33-dd{position:relative;display:block}
+.s33-dd .s33-btn{display:flex;align-items:center;gap:.4rem;background:none;border:0;padding:.5rem .3rem;font:inherit;letter-spacing:.12em;text-transform:uppercase;color:#1a1a1a;cursor:pointer;white-space:nowrap}
+.s33-dd .s33-list{position:absolute;top:100%;right:0;min-width:11rem;display:none;flex-direction:column;background:#fff;border:1px solid rgba(26,26,26,.15);box-shadow:0 10px 30px rgba(0,0,0,.12);padding:.4rem 0;z-index:500;direction:ltr}
+html[dir=rtl] .s33-dd .s33-list{right:auto;left:0}
+.s33-dd.open .s33-list{display:flex}
+.s33-dd .s33-list>*{display:block;padding:.6rem 1.1rem!important;font-size:14px;line-height:1.3;letter-spacing:normal!important;text-transform:none;text-align:left;text-decoration:none;border:0!important;color:rgba(26,26,26,.65)!important;cursor:pointer}
+.s33-dd .s33-list>*:hover{background:#f4f4f2;color:#1a1a1a!important}
+.s33-dd .s33-list>.active{color:#1a1a1a!important;font-weight:600}
+.drawer-lang{flex-wrap:wrap;row-gap:.9rem}
+.drawer-lang>*{text-transform:none;letter-spacing:normal!important}
+</style>
+<script id="s33-langmenu-js">
+(function(){
+  var N={it:'Italiano',en:'English',es:'Español',fr:'Français',zh:'中文',ja:'日本語',hi:'हिन्दी',ar:'العربية'};
+  var cur=(document.documentElement.lang||'it').slice(0,2);
+  function code(el){var t=el.textContent.trim();return el.getAttribute('data-code')||(el.getAttribute('lang')||'').slice(0,2)||(el.getAttribute('data-s33')||t.toLowerCase())}
+  function names(box){[].forEach.call(box.children,function(el){var c=code(el);if(!N[c])return;el.setAttribute('data-s33',c);el.setAttribute('data-code',c);el.textContent=N[c];el.classList.toggle('active',c===cur)})}
+  var d=document.querySelector('.drawer-lang'); if(d) names(d);
+  var nav=document.querySelector('.nav-lang'); if(!nav) return;
+  var list=document.createElement('div'); list.className='s33-list'; list.id='s33-lang-list';
+  while(nav.firstChild) list.appendChild(nav.firstChild);
+  var b=document.createElement('button'); b.type='button'; b.className='s33-btn';
+  b.setAttribute('aria-expanded','false'); b.setAttribute('aria-controls',list.id);
+  b.innerHTML='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><b style="font-weight:500"></b><span aria-hidden="true">▾</span>';
+  nav.appendChild(b); nav.appendChild(list); nav.classList.add('s33-dd'); names(list);
+  function show(){var c=(document.documentElement.lang||'it').slice(0,2);cur=c;b.querySelector('b').textContent=c.toUpperCase();[].forEach.call(list.children,function(el){el.classList.toggle('active',code(el)===c)})}
+  function set(o){nav.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+  b.addEventListener('click',function(e){e.stopPropagation();set(!nav.classList.contains('open'))});
+  document.addEventListener('click',function(){set(false);setTimeout(show,0)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  show(); window.addEventListener('load',show);
+})();
+</script>
+<!-- /s33-langmenu -->
 </body>
 </html>
