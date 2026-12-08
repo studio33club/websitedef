@@ -27,6 +27,17 @@ LANGS = {
                fonts='"Kohinoor Devanagari","Noto Sans Devanagari","Nirmala UI","Mangal"',
                # la spaziatura fra lettere spezza la linea superiore (shirorekha) del devanagari
                css='body.lang-hi *{letter-spacing:normal!important}'),
+    'ar': dict(html='ar', hreflang='ar', label='العربية', locale='ar_AR', name_it='versione araba', dir='rtl',
+               fonts='"Geeza Pro","SF Arabic","Noto Sans Arabic","Segoe UI","Tahoma"',
+               # lo spazio fra lettere spezza le legature arabe; caroselli e player restano da sinistra a destra
+               css='body.lang-ar *{letter-spacing:normal!important}'
+                   'body.lang-ar [class*="marquee"],body.lang-ar [class*="track"],body.lang-ar [class*="carousel"],body.lang-ar [class*="slider"],body.lang-ar .nav-lang,body.lang-ar .drawer-lang{direction:ltr}'
+                   'body.lang-ar .hero-slider{direction:ltr}body.lang-ar .hslide{direction:rtl}'
+                   'body.lang-ar .skip-link{left:auto;right:-9999px}body.lang-ar .skip-link:focus{right:0}'
+                   'body.lang-ar [style*="left:-5000px"]{left:auto!important;right:-5000px}'
+                   'body.lang-ar .nav-drawer:not(.open){visibility:hidden}'
+                   'body.lang-ar a[href^="tel:"],body.lang-ar a[href*="wa.me"]{direction:ltr;unicode-bidi:isolate}'
+                   'body.lang-ar input[type=email],body.lang-ar input[type=tel]{direction:ltr;text-align:right}'),
 }
 
 

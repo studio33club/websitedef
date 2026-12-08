@@ -29,7 +29,7 @@ def pages():
     yield '/', os.path.join(ROOT, 'index.html')
     for d in sorted(os.listdir(ROOT)):
         f = os.path.join(ROOT, d, 'index.html')
-        if d in LANGS or d in ('_i18n', '_guide', 'src') or d.startswith('.') or not os.path.isfile(f):
+        if d in LANGS or d in ('_i18n', '_guide', 'src', 'DA-CARICARE') or d.startswith('.') or not os.path.isfile(f):
             continue
         yield '/%s/' % d, f
 
@@ -89,7 +89,22 @@ def patch(url, path, code):
     return code + (' + hreflang' if url in TRANSLATED else '')
 
 
+def menu(path):
+    """Menu lingue compatto (pulsante unico con tendina): blocco preso da menu_lingue.html."""
+    block = open(os.path.join(HERE, 'menu_lingue.html'), encoding='utf-8').read()
+    s = open(path, encoding='utf-8').read()
+    if 'class="nav-lang"' not in s:
+        return None
+    new = re.sub(r'<!-- s33-langmenu -->.*?<!-- /s33-langmenu -->\n', '', s, flags=re.S)
+    i = new.rfind('</body>')
+    new = new[:i] + block + new[i:]
+    if new == s:
+        return None
+    open(path, 'w', encoding='utf-8').write(new)
+    return 'menu'
+
+
 if __name__ == '__main__':
     for url, path in pages():
-        done = [r for r in (patch(url, path, c) for c in LANGS) if r]
+        done = [r for r in (patch(url, path, c) for c in LANGS) if r] + [r for r in [menu(path)] if r]
         print('%-16s %s' % (url, ', '.join(done) or 'già aggiornata'))

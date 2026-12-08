@@ -195,7 +195,7 @@ def set_meta(html, page):
     m = META[page]
     full_tr, full_it = SITE + lang_url(CODE, it_url), SITE + it_url
     esc = lambda s: s.replace('&', '&amp;').replace('"', '&quot;')
-    html = re.sub(r'<html lang="[^"]*">', '<html lang="%s">' % L['html'], html, count=1)
+    html = re.sub(r'<html lang="[^"]*">', '<html lang="%s"%s>' % (L['html'], ' dir="rtl"' if L.get('dir') == 'rtl' else ''), html, count=1)
     html = re.sub(r'<title>.*?</title>', '<title>%s</title>' % m['title'], html, count=1, flags=re.S)
     for sel, val in (('name="description"', m['desc']), ('property="og:title"', m['title']),
                      ('property="og:description"', m['desc']), ('name="twitter:title"', m['title']),
