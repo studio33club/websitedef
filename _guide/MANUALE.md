@@ -423,3 +423,10 @@ Utili se un domani interverrà uno sviluppatore.
 - [ ] Caricare lo spot da 30 secondi su YouTube e collegarlo
 - [ ] Sostituire il titolo generico "Studio 33" dei 13 video con i titoli reali
 - [ ] Al passaggio sul dominio definitivo: aggiornare il `canonical` e togliere il banner "ANTEPRIMA / BOZZA"
+
+
+## Lingue (dicembre 2026)
+Le pagine italiane contengono solo italiano. Le traduzioni EN/ES/FR sono in _i18n/traduzioni.json.
+Dopo ogni modifica ai testi italiani: aggiorna traduzioni.json, poi
+`python3 _i18n/build.py` e `python3 _i18n/sitemap.py`. build.py elenca i testi senza traduzione.
+Non modificare a mano le cartelle en/ es/ fr/ zh/ ja/ hi/.

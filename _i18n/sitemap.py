@@ -3,7 +3,7 @@
 import os, re, sys, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from langs import LANGS, PAGES, lang_url
+from langs import LANGS, PAGES, EXTRA_PAGES, lang_url, pages_for, alternates as alts
 SITE = 'https://studio33club.com'
 TODAY = datetime.date.today().isoformat()
 p = os.path.join(ROOT, 'sitemap.xml')
@@ -11,17 +11,15 @@ s = open(p, encoding='utf-8').read()
 
 
 def alternates(it):
-    out = ''.join('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>\n' % (l, SITE, it) for l in ('it', 'en', 'es', 'fr'))
-    out += ''.join('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>\n' % (c['hreflang'], SITE, lang_url(cc, it)) for cc, c in LANGS.items())
-    return out + '    <xhtml:link rel="alternate" hreflang="x-default" href="%s%s"/>\n' % (SITE, it)
+    return ''.join('    <xhtml:link rel="alternate" hreflang="%s" href="%s%s"/>\n' % (l, SITE, u) for l, u in alts(it))
 
 
 def entry_re(url):
     return re.compile(r'  <url>\n    <loc>%s</loc>\n.*?  </url>\n' % re.escape(SITE + url), re.S)
 
 
-for k, it in PAGES.items():
-    for url in [it] + [lang_url(c, it) for c in LANGS]:
+for k, it in dict(PAGES, **EXTRA_PAGES).items():
+    for url in [it] + [lang_url(c, it) for c in LANGS if it in pages_for(c).values()]:
         m = entry_re(url).search(s)
         if m:
             block = m.group(0)

@@ -32,11 +32,12 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 from langgroups import find_groups
-from langs import LANGS, PAGES, lang_url
+from langs import LANGS, PAGES, EXTRA_PAGES, lang_url, pages_for, alternates
 
 SITE = 'https://studio33club.com'
-SRC = {k: os.path.join(ROOT, it.strip('/'), 'index.html') if it != '/' else os.path.join(ROOT, 'index.html')
-       for k, it in PAGES.items()}
+SRC = {k: os.path.join(ROOT, it.strip('/'), 'index.html') for k, it in dict(PAGES, **EXTRA_PAGES).items()}
+
+SRCURL = dict(PAGES, **EXTRA_PAGES)
 
 def norm(s):
     return ' '.join(s.split())
@@ -55,17 +56,23 @@ def use_lang(code):
     global L, CODE, TM, X, META, CRUMB, ATTR, JSONLD, WA, REVIEWS, TEXT
     L, CODE = LANGS[code], code
     TM = {}
-    for n in (1, 2, 3):
+    for n in (() if L.get('native') else (1, 2, 3)):
         for i, tr in importlib.import_module('%s_part%d' % (code, n)).T.items():
             TM[norm(_keys[i])] = tr
     # titoli dei video YouTube nella griglia della home (indici 23-47): titoli propri, restano in originale
-    for _i in range(23, 48):
+    for _i in (() if L.get('native') else range(23, 48)):
         TM.setdefault(norm(_keys[_i]), _keys[_i].strip())
     X = importlib.import_module('%s_extra' % code)
     META, CRUMB, ATTR, JSONLD, WA, REVIEWS, TEXT = X.META, X.CRUMB, X.ATTR, X.JSONLD, X.WA, X.REVIEWS, X.TEXT
 
 
+ARCH = json.load(open(os.path.join(HERE, 'traduzioni.json'), encoding='utf-8'))
+
+
 def lang_css():
+    if L.get('native'):
+        return ('<style id="s33-%s">.nav-lang a,.drawer-lang a{color:inherit;text-decoration:none;cursor:pointer;transition:color .2s}'
+                '.nav-lang a{padding:.1rem .3rem;border-bottom:.5px solid transparent}.nav-lang a:hover,.drawer-lang a:hover{color:var(--w)}</style>\n') % CODE
     return '''
 <style id="s33-%(code)s">
 /* ── %(name)s (generata da _i18n/build.py) ── */
@@ -86,7 +93,7 @@ body.lang-%(code)s{line-break:strict;word-break:normal}
 
 
 def is_relative(u):
-    return not re.match(r'^(?:[a-z][a-z0-9+.-]*:|//|/|#|\{|\$)', u, re.I) and u.strip() != ''
+    return not re.match(r'''^(?:[a-z][a-z0-9+.-]*:|//|/|#|\{|\$|')''', u, re.I) and u.strip() != ''
 
 
 def absolutize(html, page_url):
@@ -113,7 +120,7 @@ def absolutize(html, page_url):
 
 def link_lang_pages(html):
     """I link verso pagine che hanno una versione tradotta puntano a /<lingua>/…"""
-    for k, it in PAGES.items():
+    for k, it in pages_for(CODE).items():
         tr = lang_url(CODE, it)
         if it == '/':
             html = re.sub(r'href="/(#[^"]*)?"', lambda m: 'href="%s%s"' % (tr, m.group(1) or ''), html)
@@ -125,6 +132,23 @@ def link_lang_pages(html):
 
 def translate_groups(html, page):
     groups = find_groups(html)
+    if L.get('native'):
+        seen, edits = {}, []
+        for g in groups:
+            if 'it' not in g['items']:
+                continue
+            key = norm(g['items']['it'])
+            i = seen[key] = seen.get(key, -1) + 1
+            found = ARCH.get(page, {}).get(key)
+            raw = found[min(i, len(found) - 1)].get(CODE) if found else None
+            if raw is None:
+                if re.search(r'[A-Za-zÀ-ÿ]{3,}', re.sub(r'<[^>]+>', '', key)):
+                    missing.setdefault((CODE, key), set()).add(page)
+                raw = g['raws']['it'].replace('data-lang="it"', 'data-lang="%s"' % CODE, 1)
+            edits.append((g['start'], g['end'], raw))
+        for a, b, raw in reversed(edits):
+            html = html[:a] + raw + html[b:]
+        return html
     for g in reversed(groups):
         it = g['items'].get('it')
         if it is None:
@@ -167,7 +191,7 @@ def translate_text(html):
 
 
 def set_meta(html, page):
-    it_url = PAGES[page]
+    it_url = SRCURL[page]
     m = META[page]
     full_tr, full_it = SITE + lang_url(CODE, it_url), SITE + it_url
     esc = lambda s: s.replace('&', '&amp;').replace('"', '&quot;')
@@ -184,15 +208,13 @@ def set_meta(html, page):
     # hreflang + canonical
     html = re.sub(r'(?:<link rel="alternate" hreflang="[^"]+" href="[^"]*">\s*)+', '', html)
     html = re.sub(r'<link rel="canonical" href="[^"]*">',
-                  '\n'.join(['<link rel="alternate" hreflang="%s" href="%s">' % (l, full_it) for l in ('it', 'en', 'es', 'fr')] +
-                            ['<link rel="alternate" hreflang="%s" href="%s%s">' % (c['hreflang'], SITE, lang_url(cc, it_url)) for cc, c in LANGS.items()] +
-                            ['<link rel="alternate" hreflang="x-default" href="%s">' % full_it,
-                             '<link rel="canonical" href="%s">' % full_tr]), html, count=1)
+                  '\n'.join(['<link rel="alternate" hreflang="%s" href="%s%s">' % (l, SITE, u) for l, u in alternates(it_url)] +
+                            ['<link rel="canonical" href="%s">' % full_tr]), html, count=1)
     return html
 
 
 def jsonld(html, page):
-    it_url = PAGES[page]
+    it_url = SRCURL[page]
     tr_url = lang_url(CODE, it_url)
     meta = META[page]
 
@@ -207,10 +229,10 @@ def jsonld(html, page):
             if 'knowsLanguage' in out:
                 out['knowsLanguage'] = out['knowsLanguage'] + [c for c in LANGS if c not in out['knowsLanguage']]
             if t == 'WebSite':
-                out['inLanguage'] = ['it', 'en', 'es', 'fr'] + [c['hreflang'] for c in LANGS.values()]
+                out['inLanguage'] = list(dict.fromkeys(['it', 'en', 'es', 'fr'] + [c['hreflang'] for c in LANGS.values()]))
             if t == 'ListItem':
                 url = out.get('item', '')
-                for kk, iu in PAGES.items():
+                for kk, iu in pages_for(CODE).items():
                     if url == SITE + iu:
                         out['item'] = SITE + lang_url(CODE, iu)
                         out['name'] = CRUMB[kk]
@@ -220,7 +242,7 @@ def jsonld(html, page):
         if isinstance(x, str) and key in ('name', 'description', 'text'):
             if x in JSONLD:
                 return JSONLD[x]
-            if re.search(r'[a-z]{4,}', x) and x not in ('Studio 33', 'Studio 33 Trastevere', 'Hi-End Audio', 'Home', 'Location'):
+            if not L.get('native') and re.search(r'[a-z]{4,}', x) and x not in ('Studio 33', 'Studio 33 Trastevere', 'Hi-End Audio', 'Home', 'Location'):
                 missing.setdefault((CODE, '[json-ld] ' + x), set()).add(page)
         return x
 
@@ -239,14 +261,18 @@ def jsonld(html, page):
 
 
 def lang_switcher(html, page):
-    it_url = PAGES[page]
-    links = ''.join('<a href="%s?lang=%s" hreflang="%s" lang="%s">%s</a>\n      ' % (it_url, l, l, l, l.upper())
-                    for l in ('it', 'en', 'es', 'fr'))
-    for cc, c in LANGS.items():
-        if cc == CODE:
-            links += '<span class="active" data-code="%s" lang="%s">%s</span>\n      ' % (cc, c['html'], c['label'])
+    it_url = SRCURL[page]
+    links = ''
+    for l in ('it', 'en', 'es', 'fr') + tuple(c for c, v in LANGS.items() if not v.get('native')):
+        c = LANGS.get(l)
+        label = c['label'] if c else l.upper()
+        if l == CODE:
+            links += '<span class="active" data-code="%s" lang="%s">%s</span>\n      ' % (l, c['html'], label)
+        elif c:
+            target = lang_url(l, it_url if it_url in pages_for(l).values() else '/')
+            links += '<a href="%s" hreflang="%s" lang="%s" data-code="%s">%s</a>\n      ' % (target, c['hreflang'], c['html'], l, label)
         else:
-            links += '<a href="%s" hreflang="%s" lang="%s" data-code="%s">%s</a>\n      ' % (lang_url(cc, it_url), c['hreflang'], c['html'], cc, c['label'])
+            links += '<a href="%s?lang=%s" hreflang="%s" lang="%s">%s</a>\n      ' % (it_url, l, l, l, label)
     links = links.rstrip()
     html = re.sub(r'(<div class="nav-lang"[^>]*>).*?(</div>)',
                   lambda m: m.group(1) + '\n      ' + links + '\n    ' + m.group(2), html, count=1, flags=re.S)
@@ -261,6 +287,8 @@ def lang_switcher(html, page):
 def scripts(html, page):
     # niente redirect "sessione in altra lingua -> /xx/" dentro le pagine tradotte (eviterebbe loop)
     html = re.sub(r"\n\s*else if\(saved === '[a-z]{2}'[^\n]*", '', html)
+    # il rimando delle pagine italiane a /en/ non serve nelle pagine tradotte
+    html = re.sub(r"\n[^\n]*/\* s33-native \*/[^\n]*", '', html)
     # lingua fissa
     n = html.count("setLang(lang || 'it');")
     assert n == 1, (page, 'setLang init', n)
@@ -269,6 +297,8 @@ def scripts(html, page):
     for fr, cat in (("fr: 'Bonjour ! Je voudrais des informations sur Studio 33.'", 'generic'),
                     ("fr: 'Bonjour, je voudrais des informations sur la location de Studio 33.'", 'location'),
                     ("fr: 'Bonjour, je voudrais des informations sur le Cours DJ & Production qui débute le 3 mars à Studio 33.'", 'dj')):
+        if L.get('native'):
+            continue
         html = html.replace(fr, fr + ",\n    %s: '%s'" % (CODE, WA[cat]))
     # esperienze: meta dinamici e recensioni
     html = html.replace('var m = S33_META[lang] || S33_META.it;', 'var m = S33_META[lang]; if(!m) return;')
@@ -276,6 +306,8 @@ def scripts(html, page):
         m = re.search(r'var pool = (\[.*?\]);\n', html)
         pool = json.loads(m.group(1))
         for r in pool:
+            if L.get('native'):
+                continue
             city, q = REVIEWS[r['name']]
             r['q'][CODE] = q
             if r.get('city'):
@@ -292,7 +324,7 @@ def forms(html):
 
 
 def build(page):
-    it_url = PAGES[page]
+    it_url = SRCURL[page]
     tr_url = lang_url(CODE, it_url)
     html = open(SRC[page], encoding='utf-8').read()
     html = translate_groups(html, page)
@@ -318,7 +350,7 @@ if __name__ == '__main__':
     codes = sys.argv[1:] or list(LANGS)
     for code in codes:
         use_lang(code)
-        for p in PAGES:
+        for p in pages_for(code):
             print('ok', os.path.relpath(build(p), ROOT))
     if missing:
         print('\nTesti senza traduzione (rimasti in italiano):')

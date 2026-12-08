@@ -2,7 +2,7 @@
 
 > Studio 33 is a location, production house and independent creative hub in Trastevere, Rome (Via della Paglia 33a, 00153 Roma, Italy). A 250 m² former photography studio, active since the 1980s and fully renovated in 2019, with a hi-end audio listening room (Oswalds Mill Audio), a collection of over 6,000 vinyl records, an in-house broadcast-quality production studio, 4K laser projection and a space for corporate events, shootings and cultural experiences.
 
-The site is in Italian, English, Spanish and French (language switch on the same URL) and has a Simplified Chinese version under /zh/, a Japanese version under /ja/ and a Hindi version under /hi/.
+The site is in Italian, has full English (/en/), Spanish (/es/) and French (/fr/) versions and has a Simplified Chinese version under /zh/, a Japanese version under /ja/ and a Hindi version under /hi/.
 
 ## Main pages
 - [Home](https://studio33club.com/): overview of Studio 33 — location, production, hi-end audio, team, clients, video reel.
@@ -15,6 +15,36 @@ The site is in Italian, English, Spanish and French (language switch on the same
 - [Works](https://studio33club.com/works/) and [Projects](https://studio33club.com/lavori/): commercials, reels, live sessions and productions made at Studio 33.
 - [Press](https://studio33club.com/resonance/): press coverage (Monocle, Il Foglio, Il Messaggero and others) and press kit.
 - [Contact & booking](https://studio33club.com/contatti/): booking form for spaces, listening sessions and events; reply within 48 hours.
+
+## English pages
+- [Home](https://studio33club.com/en/): overview of the studio.
+- [Location & events](https://studio33club.com/en/location/): 250 sqm venue rental for events and shoots.
+- [Production](https://studio33club.com/en/produzione/): video, audio, podcast and 4K streaming.
+- [Hi-End Audio](https://studio33club.com/en/hi-end-audio/): listening room, free demo by appointment.
+- [Experiences](https://studio33club.com/en/esperienze/): cultural experiences in Rome.
+- [Education](https://studio33club.com/en/formazione/): DJ and production course, Management by Music, music therapy.
+- [Works](https://studio33club.com/en/works/): videos and live sessions.
+- [Contact & booking](https://studio33club.com/en/contatti/): booking form, reply within 48 hours.
+
+## Spanish pages
+- [Home](https://studio33club.com/es/): overview of the studio.
+- [Location & events](https://studio33club.com/es/location/): 250 sqm venue rental for events and shoots.
+- [Production](https://studio33club.com/es/produzione/): video, audio, podcast and 4K streaming.
+- [Hi-End Audio](https://studio33club.com/es/hi-end-audio/): listening room, free demo by appointment.
+- [Experiences](https://studio33club.com/es/esperienze/): cultural experiences in Rome.
+- [Education](https://studio33club.com/es/formazione/): DJ and production course, Management by Music, music therapy.
+- [Works](https://studio33club.com/es/works/): videos and live sessions.
+- [Contact & booking](https://studio33club.com/es/contatti/): booking form, reply within 48 hours.
+
+## French pages
+- [Home](https://studio33club.com/fr/): overview of the studio.
+- [Location & events](https://studio33club.com/fr/location/): 250 sqm venue rental for events and shoots.
+- [Production](https://studio33club.com/fr/produzione/): video, audio, podcast and 4K streaming.
+- [Hi-End Audio](https://studio33club.com/fr/hi-end-audio/): listening room, free demo by appointment.
+- [Experiences](https://studio33club.com/fr/esperienze/): cultural experiences in Rome.
+- [Education](https://studio33club.com/fr/formazione/): DJ and production course, Management by Music, music therapy.
+- [Works](https://studio33club.com/fr/works/): videos and live sessions.
+- [Contact & booking](https://studio33club.com/fr/contatti/): booking form, reply within 48 hours.
 
 ## 中文页面 (Simplified Chinese)
 - [首页](https://studio33club.com/zh/): Studio 33 简介——罗马特拉斯提弗列的场地、制作公司与独立创意中心。

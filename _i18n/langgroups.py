@@ -35,19 +35,20 @@ def find_groups(s):
             break
         if _in_script_or_style(s, m.start(), ranges):
             pos = m.end(); continue
-        items, order = {}, []
+        items, order, raws = {}, [], {}
         g_start = m.start(); cur = m; first = m
         while True:
             tag, lang = cur.group(1), cur.group(3)
             inner_end, close_end = _match_close(s, tag, cur.end())
             items[lang] = s[cur.end():inner_end]
             order.append(lang)
+            raws[lang] = s[cur.start():close_end]
             end = close_end
             nxt = OPEN_RE.match(s, end + (len(s[end:]) - len(s[end:].lstrip())))
             if nxt and nxt.group(3) not in items:
                 cur = nxt; continue
             break
         groups.append(dict(start=g_start, end=end, tag=first.group(1),
-                           a1=first.group(2), a2=first.group(4), items=items, order=order))
+                           a1=first.group(2), a2=first.group(4), items=items, order=order, raws=raws))
         pos = end
     return groups

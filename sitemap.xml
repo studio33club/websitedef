@@ -7,9 +7,9 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/"/>
@@ -21,9 +21,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/location/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/location/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/location/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/location/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/location/"/>
@@ -31,13 +31,13 @@
   </url>
   <url>
     <loc>https://studio33club.com/produzione/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/produzione/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/produzione/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/produzione/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/produzione/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/produzione/"/>
   </url>
   <url>
@@ -46,9 +46,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/contatti/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/contatti/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/contatti/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/contatti/"/>
@@ -60,9 +60,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/hi-end-audio/"/>
@@ -70,13 +70,13 @@
   </url>
   <url>
     <loc>https://studio33club.com/formazione/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/formazione/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/formazione/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/formazione/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/formazione/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/formazione/"/>
   </url>
   <url>
@@ -85,9 +85,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/esperienze/"/>
@@ -95,35 +95,35 @@
   </url>
   <url>
     <loc>https://studio33club.com/works/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/works/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/works/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/works/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/works/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/works/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/works/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/works/"/>
   </url>
   <url>
     <loc>https://studio33club.com/resonance/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/resonance/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/resonance/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/resonance/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/resonance/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/resonance/"/>
   </url>
   <url>
     <loc>https://studio33club.com/privacy/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/privacy/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/privacy/"/>
   </url>
   <url>
@@ -132,9 +132,9 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/"/>
@@ -146,9 +146,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/location/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/location/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/location/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/location/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/location/"/>
@@ -160,9 +160,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/hi-end-audio/"/>
@@ -174,9 +174,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/esperienze/"/>
@@ -188,9 +188,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/contatti/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/contatti/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/contatti/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/contatti/"/>
@@ -202,9 +202,9 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/"/>
@@ -216,9 +216,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/location/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/location/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/location/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/location/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/location/"/>
@@ -230,9 +230,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/hi-end-audio/"/>
@@ -244,9 +244,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/esperienze/"/>
@@ -258,9 +258,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/contatti/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/contatti/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/contatti/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/contatti/"/>
@@ -272,9 +272,9 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/"/>
@@ -286,9 +286,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/location/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/location/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/location/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/location/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/location/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/location/"/>
@@ -300,9 +300,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/hi-end-audio/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/hi-end-audio/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/hi-end-audio/"/>
@@ -314,9 +314,9 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/esperienze/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/esperienze/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/esperienze/"/>
@@ -328,12 +328,563 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/contatti/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/contatti/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/contatti/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/contatti/"/>
     <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/contatti/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/contatti/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/location/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/location/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/location/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/location/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/location/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/location/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/location/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/hi-end-audio/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/hi-end-audio/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/esperienze/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/esperienze/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/contatti/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/contatti/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/produzione/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/produzione/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/works/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/works/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/works/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/works/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/formazione/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/formazione/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/location/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/location/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/location/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/location/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/location/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/location/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/location/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/location/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/location/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/location/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/location/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/location/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/location/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/location/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/location/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/location/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/hi-end-audio/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/hi-end-audio/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/hi-end-audio/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/hi-end-audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/hi-end-audio/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/esperienze/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/esperienze/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/esperienze/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/esperienze/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/esperienze/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/contatti/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/contatti/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/contatti/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://studio33club.com/zh/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://studio33club.com/ja/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://studio33club.com/hi/contatti/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/contatti/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/produzione/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/produzione/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/produzione/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/produzione/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/produzione/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/works/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/works/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/works/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/works/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/works/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/works/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/works/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/works/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/works/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/formazione/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/formazione/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/formazione/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/formazione/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/formazione/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/accordatura/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/accordatura/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/accordatura/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/accordatura/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/accordatura/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/accordatura/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/accordatura/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/accordatura/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/accordatura/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/credits/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/credits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/credits/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/credits/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/credits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/credits/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/credits/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/credits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/credits/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/credits/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/credits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/credits/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/credits/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/credits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/credits/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/credits/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/credits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/credits/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/credits/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/credits/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/credits/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/credits/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/credits/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/credits/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/lavori/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/lavori/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/lavori/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/lavori/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/lavori/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/lavori/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/lavori/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/lavori/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/lavori/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/privacy/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/resonance/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/resonance/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/resonance/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/resonance/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/resonance/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/resonance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/resonance/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/streaming/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/streaming/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/en/streaming/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/streaming/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/es/streaming/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/streaming/"/>
+  </url>
+  <url>
+    <loc>https://studio33club.com/fr/streaming/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://studio33club.com/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studio33club.com/en/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://studio33club.com/es/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://studio33club.com/fr/streaming/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studio33club.com/streaming/"/>
   </url>
 </urlset>
