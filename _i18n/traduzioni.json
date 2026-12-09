@@ -8240,6 +8240,20 @@
     "es": "<span data-lang=\"es\">Otro show</span>",
     "fr": "<span data-lang=\"fr\">Autre show</span>"
    }
+  ],
+  "A Roma arriva Attrito, il format che mette in dialogo linguaggi lontani": [
+   {
+    "en": "<span data-lang=\"en\">Attrito comes to Rome, the format that brings distant languages into dialogue</span>",
+    "es": "<span data-lang=\"es\">Llega a Roma Attrito, el formato que pone en diálogo lenguajes lejanos</span>",
+    "fr": "<span data-lang=\"fr\">Attrito arrive à Rome, le format qui fait dialoguer des langages éloignés</span>"
+   }
+  ],
+  "Mixmag Italia presenta Attrito, la giornata ideata da Andrea Lai a Studio 33 domenica 13 dicembre: Colapesce che presenta il suo disco, le fotografie rave di Cheyenne Clementi, la lecture di Enrico Petrilli e No Skip, l'ascolto integrale di un album guidato da Donato Dozzy sull'impianto dello studio.": [
+   {
+    "en": "<span data-lang=\"en\">Mixmag Italia presents Attrito, the day curated by Andrea Lai at Studio 33 on Sunday 13 December: Colapesce presenting his album, Cheyenne Clementi's rave photographs, a lecture by Enrico Petrilli and No Skip, a full-album listening session led by Donato Dozzy on the studio's sound system.</span>",
+    "es": "<span data-lang=\"es\">Mixmag Italia presenta Attrito, la jornada ideada por Andrea Lai en Studio 33 el domingo 13 de diciembre: Colapesce presentando su disco, las fotografías rave de Cheyenne Clementi, la conferencia de Enrico Petrilli y No Skip, la escucha íntegra de un álbum guiada por Donato Dozzy en el equipo del estudio.</span>",
+    "fr": "<span data-lang=\"fr\">Mixmag Italia présente Attrito, la journée imaginée par Andrea Lai à Studio 33 le dimanche 13 décembre : Colapesce qui présente son disque, les photographies rave de Cheyenne Clementi, la conférence d'Enrico Petrilli et No Skip, l'écoute intégrale d'un album guidée par Donato Dozzy sur le système du studio.</span>"
+   }
   ]
  },
  "streaming": {
