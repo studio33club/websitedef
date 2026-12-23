@@ -1480,32 +1480,36 @@ body.lang-fr [data-lang="fr"]{display:inline}
 <div class="page active" id="page-home">
 
   <!-- HERO CAROSELLO -->
-  <!-- s33-attrito: si nasconde da solo dal 14/12/2026 -->
+  <!-- s33-brahja: si nasconde da solo dal 24/01/2027 -->
 <style>
-.s33-attrito{display:flex;flex-wrap:wrap;background:#f00;color:#fff}
-.s33-attrito .im{flex:1 1 300px;display:block;background:#f0f}
-.s33-attrito .im img{display:block;width:100%;height:100%;max-height:420px;object-fit:contain}
-.s33-attrito .tx{flex:1 1 360px;padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.7rem}
-.s33-attrito .k{font-size:13px;font-weight:700;text-transform:uppercase}
-.s33-attrito h2{margin:0;color:#fff;font-family:Helvetica,Arial,sans-serif;font-size:clamp(52px,8vw,96px);line-height:.95;font-weight:900;letter-spacing:-.03em!important}
-.s33-attrito .a{font-size:17px;font-style:italic}
-.s33-attrito .d{font-size:20px;font-weight:700}
-.s33-attrito p{margin:0;font-size:15px;line-height:1.55;max-width:34rem;color:#fff}
-.s33-attrito .cta{margin-top:.6rem;background:#fff;color:#c00;padding:.9rem 1.6rem;font-size:14px;font-weight:700;text-transform:uppercase;text-decoration:none}
+.s33-brahja{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;background:#000;color:#fff}
+.s33-brahja .im{flex:0 1 540px;min-width:min(100%,320px);display:block;overflow:hidden;aspect-ratio:1200/1050}
+.s33-brahja .im img{display:block;width:100%;height:auto;max-width:none;transform:translateY(-32.5%)}
+.s33-brahja .tx{flex:1 1 360px;max-width:640px;box-sizing:border-box;padding:clamp(1.5rem,4vw,3rem);display:flex;flex-direction:column;align-items:flex-start;gap:.8rem}
+.s33-brahja .k{font-size:13px;font-weight:700;text-transform:uppercase;color:#bfefff}
+.s33-brahja h2{margin:0;width:100%;max-width:480px}
+.s33-brahja h2 span{display:block;overflow:hidden;aspect-ratio:1056/200}
+.s33-brahja h2 img{display:block;width:113.64%;height:auto;max-width:none;transform:translate(-6%,-7.9%)}
+.s33-brahja .a{font-family:Georgia,serif;font-size:clamp(20px,2.2vw,26px);line-height:1.25;font-weight:700}
+.s33-brahja .d{font-size:18px;font-weight:700}
+.s33-brahja .p{font-size:14px;color:#eeeaa6}
+.s33-brahja .cta{margin-top:.6rem;background:#fff;color:#000;padding:1rem 1.7rem;font-family:"Arial Black",Arial,Helvetica,sans-serif;font-size:14px;font-weight:900;text-transform:uppercase;text-decoration:none}
+@media(max-width:800px){[dir=rtl] .s33-brahja .cta{align-self:flex-end}}
+.s33-brahja .cta:hover,.s33-brahja .cta:focus-visible{background:#bfefff}
 </style>
-<section class="s33-attrito" id="s33-attrito" aria-label="Attrito">
-  <a class="im" href="https://calendly.com/studio33trastevere/attrito" target="_blank" rel="noopener"><img src="/attrito-studio33.jpg" alt="Attrito, domenica 13 dicembre a Studio 33" onerror="this.parentNode.style.display='none'"></a>
+<section class="s33-brahja" id="s33-brahja" aria-label="BRAHJA">
+  <a class="im" href="/newsletter-brahja" tabindex="-1" aria-hidden="true"><img src="/locandina-brahja.jpg" width="1200" height="2080" alt=""></a>
   <div class="tx">
-    <span class="k">Studio 33 presenta</span>
-    <h2><span dir="ltr">ATTRITO</span></h2>
-    <span class="a">Un esercizio di Andrea Lai.</span>
-    <span class="d">domenica 13 dicembre, dalle 15:00</span>
-    <p>Storia, musica, teatro, fotografia e scrittura. Ingresso libero su registrazione, slot per slot.</p>
-    <a class="cta" href="https://calendly.com/studio33trastevere/attrito" target="_blank" rel="noopener">Prenota il tuo slot</a>
+    <span class="k">Private show at Studio 33</span>
+    <h2><span dir="ltr"><img src="/locandina-brahja.jpg" width="1200" height="2080" alt="BRAHJA, private show at Studio 33, Saturday 23 January 2027"></span></h2>
+    <span class="a">Cosmic jazz from New York, for one night in Rome</span>
+    <span class="d">Saturday 23 January 2027, 8 pm</span>
+    <span class="p">Contribution €25 · Limited places</span>
+    <a class="cta" href="/newsletter-brahja">Book your place</a>
   </div>
 </section>
-<script>if(Date.now()>=Date.parse('2026-12-14T00:00:00+01:00'))document.getElementById('s33-attrito').remove();</script>
-<!-- /s33-attrito -->
+<script>if(Date.now()>=Date.parse('2027-01-24T00:00:00+01:00'))document.getElementById('s33-brahja').remove();</script>
+<!-- /s33-brahja -->
   <div class="hero-slider">
     <div class="hero-track" id="heroTrack">
       <div class="hslide" id="heroSlide0"></div>
