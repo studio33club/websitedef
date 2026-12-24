@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rato Karte. Special di Natale di Studio 33</title>
+<meta name="description" content="Quaranta cartoline di Natale, una dopo l’altra. Lo special natalizio di Studio 33.">
+<link rel="canonical" href="https://studio33club.com/RATO/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rato Karte">
+<meta property="og:description" content="Quaranta cartoline di Natale, una dopo l’altra.">
+<meta property="og:url" content="https://studio33club.com/RATO/">
+<meta property="og:image" content="https://studio33club.com/RATO/img/rato-karte-social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d4a76">
+<link rel="preload" href="font/metamorphous-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Metamorphous;src:url(font/metamorphous-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Metamorphous;src:url(font/metamorphous-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Grenze;src:url(font/grenze-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Grenze;src:url(font/grenze-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@property --bg{syntax:"<color>";inherits:true;initial-value:#0d4a76}
+@property --fg{syntax:"<color>";inherits:true;initial-value:#f5f2e9}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{--bg:#0d4a76;--fg:#f5f2e9;--jamb:clamp(44px,5vw,84px);background:var(--bg);color:var(--fg);padding-inline:var(--jamb);position:relative;font-family:Grenze,Georgia,serif;overflow-x:hidden;overflow-x:clip;transition:--bg 1.2s ease,--fg .7s ease .1s}
+body[data-tone=g]{--bg:#17493a}
+body[data-tone=r]{--bg:#6d1626}
+body[data-tone=s]{--bg:#e9e6db;--fg:#0b3352}
+/* La cornice: stipiti e architravi a pleter, come nelle chiese altomedievali dalmate */
+.stipite{position:absolute;top:0;bottom:0;width:var(--jamb);pointer-events:none}
+.stipite.sx{left:0}.stipite.dx{right:0}
+.stipite,.trave{background:var(--fg);-webkit-mask:var(--m);mask:var(--m)}
+.stipite{--m:url(img/pleter-v.png) center top/calc(var(--jamb)*.72) auto repeat-y}
+.trave{--m:url(img/pleter-o.png) center/auto calc(var(--jamb)*.72) round no-repeat;height:var(--jamb)}
+h1,.t,.fine p{font-family:Metamorphous,Grenze,serif;font-weight:400}
+.apre{min-height:86vh;min-height:86svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:6vh 4vw 5vh}
+h1{font-size:min(20vw,33vh);line-height:.92;letter-spacing:-.01em}
+h1 span{display:block}
+.apre p{font-size:clamp(1.25rem,2vw,1.8rem);margin-top:clamp(1.6rem,4vh,3rem)}
+.apre .rato{max-width:31em;margin-top:1.3rem;font-size:clamp(1.25rem,1.75vw,1.6rem);line-height:1.38;text-wrap:pretty}
+main{overflow-x:clip}
+.k{--w:min(52vw,calc(86vh*var(--r)));display:flex;align-items:center;gap:clamp(1.6rem,3.6vw,4rem);padding-inline:calc(2.5vw + var(--dx)) 2.5vw;margin-top:-5vh}
+.k:first-child{margin-top:9vh}
+.k.d{flex-direction:row-reverse;padding-inline:2.5vw calc(2.5vw + var(--dx))}
+.k img{display:block;flex:none;width:var(--w);height:auto;transform:rotate(var(--rot));box-shadow:0 2px 3px rgb(0 0 0/.3),0 22px 50px -12px rgb(0 0 0/.55)}
+figcaption{flex:0 1 25rem;min-width:0}
+.d figcaption{text-align:right}
+.t{font-size:clamp(1.7rem,2.7vw,2.7rem);line-height:1.12;text-wrap:balance}
+.r{font-size:clamp(1.15rem,1.45vw,1.45rem);line-height:1.3;margin-top:.7em;text-wrap:balance}
+.fine{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:12vh 5vw 18vh}
+.fine p{font-size:min(12vw,9rem);line-height:1}
+.fine a{color:inherit;font-size:clamp(1.25rem,2vw,1.8rem);margin-top:2.2rem;padding:.4em;text-underline-offset:.22em;text-decoration-thickness:1px}
+#flow{position:fixed;right:calc(var(--jamb) + 1rem);bottom:max(1rem,env(safe-area-inset-bottom));z-index:5;font:400 1.15rem/1 Grenze,Georgia,serif;color:var(--bg);background:var(--fg);border:0;padding:.8em 1.1em .85em;min-height:44px;cursor:pointer}
+#flow:hover{text-decoration:underline;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--fg);outline-offset:4px}
+#flow::before{content:"";display:inline-block;width:.62em;height:.72em;margin-right:.55em;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+#flow.va::before{clip-path:polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%)}
+#flow[hidden]{display:none}
+.js .k img{opacity:0;transform:translate(var(--da,-14vw),16vh) rotate(calc(var(--rot)*5));transition:opacity .7s ease,transform 1.5s cubic-bezier(.16,.8,.24,1)}
+.js .k.d img{--da:14vw}
+.js figcaption{opacity:0;transition:opacity 1s ease .65s}
+.js .k.in img{opacity:1;transform:rotate(var(--rot))}
+.js .k.in figcaption{opacity:1}
+@media (max-width:760px){
+body{--jamb:26px}
+.apre{min-height:74svh;padding-inline:3vw}
+h1{font-size:min(25vw,24vh)}
+.k,.k.d{--w:min(80vw,calc(78vh*var(--r)));display:block;padding-inline:0;margin:0 0 14vh;width:var(--w)}
+.k:first-child{margin-top:7vh}.k.s{margin-left:1.5vw}.k.d{margin-left:auto;margin-right:1.5vw}
+figcaption{padding:1.5rem .2rem 0}
+.t{font-size:1.6rem}
+#flow{right:calc(var(--jamb) + .5rem);width:44px;height:44px;padding:0}
+#flow::before{margin:0;width:.8em;height:.9em}
+#flow span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.js .k img{--da:-20vw}.js .k.d img{--da:20vw}
+}
+@media (prefers-reduced-motion:reduce){
+body{transition:none}
+.js .k img,.js figcaption{transition:opacity .4s;transform:rotate(var(--rot))}
+.js figcaption{transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="stipite sx" aria-hidden="true"></div><div class="stipite dx" aria-hidden="true"></div>
+<div class="trave" aria-hidden="true"></div>
+<header class="apre">
+<h1><span>Rato</span> <span>Karte</span></h1>
+<p>Special di Natale</p>
+<p class="rato" lang="hr">Rato je gospodin iz Splita koji je cijeloga života skupljao razglednice i poštanske marke. Povodom Božića stavio je dio svoje zbirke svima na raspolaganje.</p>
+</header>
+<div class="trave" aria-hidden="true"></div>
+<main>
+<figure class="k s" style="--r:0.6669;--dx:0.0vw;--rot:1.85deg" data-c="b">
+<img src="img/karta-01.webp" srcset="img/karta-01-m.webp 600w, img/karta-01.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="I Magi arrivano alla capanna in un bosco innevato" decoding="async">
+<figcaption lang="hr"><p class="t">Sretan Božić</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4612;--dx:6.7vw;--rot:-0.56deg" data-c="r">
+<img src="img/karta-02.webp" srcset="img/karta-02-m.webp 900w, img/karta-02.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 126vh)" width="1600" height="1095" alt="Adorazione dei Magi. Sandro Botticelli, ca. 1478–1482" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei Magi</p><p class=r>Sandro Botticelli, ca. 1478–1482</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7500;--dx:3.6vw;--rot:-1.02deg" data-c="g">
+<img src="img/karta-03.webp" srcset="img/karta-03-m.webp 675w, img/karta-03.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Sacra Famiglia e un pastore nella stalla, con contorni e cornice dorati" loading=lazy decoding="async">
+<figcaption lang="hu"><p class="t">Boldog karácsonyt!</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.8169;--dx:4.8vw;--rot:2.07deg" data-c="s">
+<img src="img/karta-04.webp" srcset="img/karta-04-m.webp 735w, img/karta-04.webp 1307w" sizes="(max-width:760px) 80vw, min(52vw, 70vh)" width="1307" height="1600" alt="Natività. Federico Barocci, 1597" loading=lazy decoding="async">
+<figcaption><p class="t">Natività</p><p class=r>Federico Barocci, 1597</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7500;--dx:6.2vw;--rot:-2.03deg" data-c="r">
+<img src="img/karta-05.webp" srcset="img/karta-05-m.webp 675w, img/karta-05.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Pittura su vetro: Gesù Bambino in fasce sotto un tetto rosso, con il bue e l’asino" loading=lazy decoding="async">
+<figcaption lang="de"><p class="t">Iesulein.</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.7881;--dx:1.5vw;--rot:0.92deg" data-c="b">
+<img src="img/karta-06.webp" srcset="img/karta-06-m.webp 709w, img/karta-06.webp 1261w" sizes="(max-width:760px) 80vw, min(52vw, 68vh)" width="1261" height="1600" alt="Adorazione dei pastori. Peter Paul Rubens, 1608" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei pastori</p><p class=r>Peter Paul Rubens, 1608</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7500;--dx:7.0vw;--rot:0.67deg" data-c="g">
+<img src="img/karta-07.webp" srcset="img/karta-07-m.webp 675w, img/karta-07.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Bambini e angeli attorno al presepe in una grotta coperta di neve" loading=lazy decoding="async">
+
+</figure>
+<figure class="k d" style="--r:0.7919;--dx:2.2vw;--rot:-1.91deg" data-c="b">
+<img src="img/karta-08.webp" srcset="img/karta-08-m.webp 713w, img/karta-08.webp 1267w" sizes="(max-width:760px) 80vw, min(52vw, 68vh)" width="1267" height="1600" alt="Madonna del Cardellino. Raffaello Sanzio, 1505–1506" loading=lazy decoding="async">
+<figcaption><p class="t">Madonna del Cardellino</p><p class=r>Raffaello Sanzio, 1505–1506</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.3333;--dx:5.8vw;--rot:2.15deg" data-c="g">
+<img src="img/karta-09.webp" srcset="img/karta-09-m.webp 900w, img/karta-09.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 115vh)" width="1600" height="1200" alt="Presepe in legno tra rami di abete e candele rosse, con francobollo e annullo di Vienna" loading=lazy decoding="async">
+<figcaption lang="de"><p class="t">Christus ist geboren!</p><p class=r>Briefmarkenwerbeschau, 1010 Wien, 25. 11. 1982</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.8263;--dx:5.3vw;--rot:-1.26deg" data-c="s">
+<img src="img/karta-10.webp" srcset="img/karta-10-m.webp 744w, img/karta-10.webp 1322w" sizes="(max-width:760px) 80vw, min(52vw, 71vh)" width="1322" height="1600" alt="Altare Paumgartner (Natività). Albrecht Dürer, ca. 1500" loading=lazy decoding="async">
+<figcaption><p class="t">Altare Paumgartner (Natività)</p><p class=r>Albrecht Dürer, ca. 1500</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7500;--dx:2.9vw;--rot:-0.29deg" data-c="g">
+<img src="img/karta-11.webp" srcset="img/karta-11-m.webp 675w, img/karta-11.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Madonna africana col Bambino e tre piccoli, su fondo di erba verde" loading=lazy decoding="async">
+
+</figure>
+<figure class="k d" style="--r:1.4572;--dx:6.9vw;--rot:1.69deg" data-c="r">
+<img src="img/karta-12.webp" srcset="img/karta-12-m.webp 900w, img/karta-12.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 125vh)" width="1600" height="1098" alt="Adorazione dei pastori. Bartolomé Esteban Murillo, ca. 1650" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei pastori</p><p class=r>Bartolomé Esteban Murillo, ca. 1650</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7500;--dx:0.8vw;--rot:-2.2deg" data-c="b">
+<img src="img/karta-13.webp" srcset="img/karta-13-m.webp 675w, img/karta-13.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Madonna in trono col Bambino, su fondo dorato" loading=lazy decoding="async">
+<figcaption lang="hr"><p class="t">Sretan Božić</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4440;--dx:6.5vw;--rot:1.55deg" data-c="s">
+<img src="img/karta-14.webp" srcset="img/karta-14-m.webp 900w, img/karta-14.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 124vh)" width="1600" height="1108" alt="Adorazione dei Magi. Gentile da Fabriano, 1423" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei Magi</p><p class=r>Gentile da Fabriano, 1423</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:4.2vw;--rot:-0.09deg" data-c="r">
+<img src="img/karta-15.webp" srcset="img/karta-15-m.webp 600w, img/karta-15.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Affresco popolare: Maria, Giuseppe, il bue e l’asino davanti al Bambino" loading=lazy decoding="async">
+
+</figure>
+<figure class="k d" style="--r:0.8025;--dx:4.2vw;--rot:-1.42deg" data-c="g">
+<img src="img/karta-16.webp" srcset="img/karta-16-m.webp 722w, img/karta-16.webp 1284w" sizes="(max-width:760px) 80vw, min(52vw, 69vh)" width="1284" height="1600" alt="Natività. Hans Baldung Grien, ca. 1520" loading=lazy decoding="async">
+<figcaption><p class="t">Natività</p><p class=r>Hans Baldung Grien, ca. 1520</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7500;--dx:6.5vw;--rot:2.18deg" data-c="b">
+<img src="img/karta-17.webp" srcset="img/karta-17-m.webp 675w, img/karta-17.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Presepe sotto una fitta nevicata, con pastori e agnelli" loading=lazy decoding="async">
+<figcaption lang="hr"><p class="t">Sretan Božić, Nova godina</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.7981;--dx:0.8vw;--rot:-1.8deg" data-c="g">
+<img src="img/karta-18.webp" srcset="img/karta-18-m.webp 718w, img/karta-18.webp 1277w" sizes="(max-width:760px) 80vw, min(52vw, 69vh)" width="1277" height="1600" alt="Sacra Famiglia. Antoon van Dyck, Cattedrale di Toledo" loading=lazy decoding="async">
+<figcaption><p class="t">Sacra Famiglia</p><p class=r>Antoon van Dyck, Cattedrale di Toledo</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.7778;--dx:6.9vw;--rot:0.48deg" data-c="r">
+<img src="img/karta-19.webp" srcset="img/karta-19-m.webp 900w, img/karta-19.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 153vh)" width="1600" height="900" alt="Madonna incoronata col Bambino, con quattro vedute di chiese slovene" loading=lazy decoding="async">
+<figcaption lang="sl"><p class="t">Marija Pomagaj z Brezij</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.7906;--dx:2.9vw;--rot:1.1deg" data-c="s">
+<img src="img/karta-20.webp" srcset="img/karta-20-m.webp 712w, img/karta-20.webp 1265w" sizes="(max-width:760px) 80vw, min(52vw, 68vh)" width="1265" height="1600" alt="Adorazione dei pastori. Jacopo Tintoretto (attr.), ca. 1578–1581" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei pastori</p><p class=r>Jacopo Tintoretto (attr.), ca. 1578–1581</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.3333;--dx:5.3vw;--rot:-2.1deg" data-c="g">
+<img src="img/karta-21.webp" srcset="img/karta-21-m.webp 900w, img/karta-21.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 115vh)" width="1600" height="1200" alt="I Magi davanti al Bambino, dipinti dentro una ghirlanda di foglie" loading=lazy decoding="async">
+
+</figure>
+<figure class="k d" style="--r:0.7931;--dx:5.8vw;--rot:1.99deg" data-c="r">
+<img src="img/karta-22.webp" srcset="img/karta-22-m.webp 714w, img/karta-22.webp 1269w" sizes="(max-width:760px) 80vw, min(52vw, 68vh)" width="1269" height="1600" alt="Adorazione dei pastori. Scuola italiana (ambito barocco), XVII secolo" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei pastori</p><p class=r>Scuola italiana (ambito barocco), XVII secolo</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7844;--dx:2.2vw;--rot:-0.84deg" data-c="g">
+<img src="img/karta-23.webp" srcset="img/karta-23-m.webp 706w, img/karta-23.webp 1255w" sizes="(max-width:760px) 80vw, min(52vw, 67vh)" width="1255" height="1600" alt="Natività (Altare di San Wolfgang). Michael Pacher, 1471–1481" loading=lazy decoding="async">
+<figcaption><p class="t">Natività (Altare di San Wolfgang)</p><p class=r>Michael Pacher, 1471–1481</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.7500;--dx:7.0vw;--rot:-0.75deg" data-c="b">
+<img src="img/karta-24.webp" srcset="img/karta-24-m.webp 675w, img/karta-24.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Un raggio di luce entra nella stalla e illumina Maria, il Bambino e Giuseppe; fuori nevica" loading=lazy decoding="async">
+
+</figure>
+<figure class="k s" style="--r:0.7937;--dx:1.5vw;--rot:1.95deg" data-c="s">
+<img src="img/karta-25.webp" srcset="img/karta-25-m.webp 714w, img/karta-25.webp 1270w" sizes="(max-width:760px) 80vw, min(52vw, 68vh)" width="1270" height="1600" alt="Madonna del Latte. Scuola italiana (ambito barocco), XVII secolo" loading=lazy decoding="async">
+<figcaption><p class="t">Madonna del Latte</p><p class=r>Scuola italiana (ambito barocco), XVII secolo</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4599;--dx:6.2vw;--rot:-2.13deg" data-c="b">
+<img src="img/karta-26.webp" srcset="img/karta-26-m.webp 900w, img/karta-26.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 126vh)" width="1600" height="1096" alt="Il popolo in costume e i pastori davanti al Bambino" loading=lazy decoding="async">
+<figcaption lang="hr"><p class="t">Rođenje Isusovo</p><p class=r>Ljudevit Seitz, Katedrala u Đakovu</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7706;--dx:4.8vw;--rot:1.18deg" data-c="s">
+<img src="img/karta-27.webp" srcset="img/karta-27-m.webp 693w, img/karta-27.webp 1233w" sizes="(max-width:760px) 80vw, min(52vw, 66vh)" width="1233" height="1600" alt="Sacra Famiglia (Weihnachten 1984). Helga Hilti, Liechtenstein, 1984" loading=lazy decoding="async">
+<figcaption><p class="t">Sacra Famiglia (Weihnachten 1984)</p><p class=r>Helga Hilti, Liechtenstein, 1984</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.6219;--dx:3.6vw;--rot:0.38deg" data-c="r">
+<img src="img/karta-28.webp" srcset="img/karta-28-m.webp 560w, img/karta-28.webp 995w" sizes="(max-width:760px) 80vw, min(52vw, 53vh)" width="995" height="1600" alt="Adorazione dei Magi. Rueland Frueauf il Vecchio, ca. 1490 (Oberhaus-Museum, Passau)" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei Magi</p><p class=r>Rueland Frueauf il Vecchio, ca. 1490 (Oberhaus-Museum, Passau)</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:6.7vw;--rot:-1.74deg" data-c="g">
+<img src="img/karta-29.webp" srcset="img/karta-29-m.webp 600w, img/karta-29.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Maria e Giuseppe in preghiera davanti al Bambino, tre angeli in volo sopra il tetto" loading=lazy decoding="async">
+
+</figure>
+<figure class="k d" style="--r:0.8075;--dx:0.0vw;--rot:2.19deg" data-c="b">
+<img src="img/karta-30.webp" srcset="img/karta-30-m.webp 727w, img/karta-30.webp 1292w" sizes="(max-width:760px) 80vw, min(52vw, 69vh)" width="1292" height="1600" alt="Madonna col Bambino e Sant’Antonio da Padova. Anton van Dyck, Pinacoteca di Brera, Milano" loading=lazy decoding="async">
+<figcaption><p class="t">Madonna col Bambino e Sant’Antonio da Padova</p><p class=r>Anton van Dyck, Pinacoteca di Brera, Milano</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.8438;--dx:6.7vw;--rot:-1.49deg" data-c="s">
+<img src="img/karta-31.webp" srcset="img/karta-31-m.webp 760w, img/karta-31.webp 1350w" sizes="(max-width:760px) 80vw, min(52vw, 73vh)" width="1350" height="1600" alt="Natività. Scuola italiana (affresco), XVI secolo" loading=lazy decoding="async">
+<figcaption><p class="t">Natività</p><p class=r>Scuola italiana (affresco), XVI secolo</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.7500;--dx:3.6vw;--rot:0.0deg" data-c="r">
+<img src="img/karta-32.webp" srcset="img/karta-32-m.webp 675w, img/karta-32.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Madre in bianco col bambino, circondata da una folla in ombra" loading=lazy decoding="async">
+<figcaption lang="hr"><p class="t">Sretan Božić</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7937;--dx:4.8vw;--rot:1.48deg" data-c="g">
+<img src="img/karta-33.webp" srcset="img/karta-33-m.webp 714w, img/karta-33.webp 1270w" sizes="(max-width:760px) 80vw, min(52vw, 68vh)" width="1270" height="1600" alt="Adorazione dei Magi. Parmigianino, ca. 1529" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei Magi</p><p class=r>Parmigianino, ca. 1529</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.8119;--dx:6.2vw;--rot:-2.19deg" data-c="r">
+<img src="img/karta-34.webp" srcset="img/karta-34-m.webp 731w, img/karta-34.webp 1299w" sizes="(max-width:760px) 80vw, min(52vw, 70vh)" width="1299" height="1600" alt="Madonna col Bambino e santi. Scuola fiamminga, XVI secolo" loading=lazy decoding="async">
+<figcaption><p class="t">Madonna col Bambino e santi</p><p class=r>Scuola fiamminga, XVI secolo</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.7500;--dx:1.5vw;--rot:1.75deg" data-c="b">
+<img src="img/karta-35.webp" srcset="img/karta-35-m.webp 675w, img/karta-35.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Madonna col Bambino, entrambi con la corona, su fondo blu" loading=lazy decoding="async">
+
+</figure>
+<figure class="k d" style="--r:1.4273;--dx:7.0vw;--rot:-0.39deg" data-c="g">
+<img src="img/karta-36.webp" srcset="img/karta-36-m.webp 900w, img/karta-36.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 123vh)" width="1600" height="1121" alt="Adorazione dei pastori. Palma il Vecchio, ca. 1523–1525" loading=lazy decoding="async">
+<figcaption><p class="t">Adorazione dei pastori</p><p class=r>Palma il Vecchio, ca. 1523–1525</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4172;--dx:2.2vw;--rot:-1.18deg" data-c="s">
+<img src="img/karta-37.webp" srcset="img/karta-37-m.webp 900w, img/karta-37.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 122vh)" width="1600" height="1129" alt="Sacra Famiglia con Santa Caterina e San Giovannino. Scuola veneta (ambito di Paolo Veronese), XVI secolo" loading=lazy decoding="async">
+<figcaption><p class="t">Sacra Famiglia con Santa Caterina e San Giovannino</p><p class=r>Scuola veneta (ambito di Paolo Veronese), XVI secolo</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.8025;--dx:5.8vw;--rot:2.12deg" data-c="g">
+<img src="img/karta-38.webp" srcset="img/karta-38-m.webp 722w, img/karta-38.webp 1284w" sizes="(max-width:760px) 80vw, min(52vw, 69vh)" width="1284" height="1600" alt="Madonna col Bambino. Scuola veneta, XVI secolo" loading=lazy decoding="async">
+<figcaption><p class="t">Madonna col Bambino</p><p class=r>Scuola veneta, XVI secolo</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4506;--dx:5.3vw;--rot:-1.95deg" data-c="s">
+<img src="img/karta-39.webp" srcset="img/karta-39-m.webp 900w, img/karta-39.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 125vh)" width="1600" height="1103" alt="La Natività di Gesù Cristo. Iconostasi della Chiesa Russo-Cattolica, Roma" loading=lazy decoding="async">
+<figcaption><p class="t">La Natività di Gesù Cristo</p><p class=r>Iconostasi della Chiesa Russo-Cattolica, Roma</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.7500;--dx:2.9vw;--rot:0.76deg" data-c="b">
+<img src="img/karta-40.webp" srcset="img/karta-40-m.webp 675w, img/karta-40.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Maria, Giuseppe e i pastori attorno alla mangiatoia; due angeli e la stella alla finestra" loading=lazy decoding="async">
+<figcaption lang="hr"><p class="t">Sretan Božić i Nova Godina!</p></figcaption>
+</figure>
+</main>
+<div class="trave" aria-hidden="true"></div>
+<footer class="fine">
+<p lang="hr">Sretan Božić</p>
+<a href="/">Buon Natale da Studio 33</a>
+</footer>
+<div class="trave" aria-hidden="true"></div>
+<button id="flow" type="button" hidden><span>Fai scorrere</span></button>
+<script>
+(function(){
+var karte=[].slice.call(document.querySelectorAll('.k')),body=document.body,b=document.getElementById('flow');
+if(!('IntersectionObserver' in window)){document.documentElement.classList.remove('js');return}
+// Ogni cartolina arriva quando entra nello schermo.
+var arriva=new IntersectionObserver(function(es){es.forEach(function(e){
+if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('in');arriva.unobserve(e.target)}
+})},{rootMargin:'0px 0px -12% 0px'});
+// Lo sfondo prende il colore della cartolina al centro.
+var tinge=new IntersectionObserver(function(es){es.forEach(function(e){
+if(e.isIntersecting)body.dataset.tone=e.target.dataset.c||"b"
+})},{rootMargin:'-50% 0px -49% 0px'});
+karte.forEach(function(k){arriva.observe(k);tinge.observe(k)});
+tinge.observe(document.querySelector('.apre'));tinge.observe(document.querySelector('.fine'));
+// Scorrimento automatico, solo su richiesta: si ferma al primo gesto.
+var va=false,y=0,t0=0;
+function stop(){va=false;b.className='';b.firstChild.textContent='Fai scorrere'}
+function passo(t){
+if(!va)return;
+var dt=Math.min(64,t-t0);t0=t;y+=innerHeight/6500*dt;window.scrollTo(0,y);
+if(y>=document.documentElement.scrollHeight-innerHeight)return stop();
+requestAnimationFrame(passo)}
+b.hidden=false;
+b.addEventListener('click',function(){
+if(va)return stop();
+va=true;y=window.scrollY;if(y>=document.documentElement.scrollHeight-innerHeight-4)y=0;
+b.className='va';b.firstChild.textContent='Ferma';t0=performance.now();requestAnimationFrame(passo)});
+['wheel','touchmove'].forEach(function(n){addEventListener(n,function(){if(va)stop()},{passive:true})});
+addEventListener('keydown',function(e){if(va&&e.target!==b)stop()});
+})();
+</script>
+</body>
+</html>
