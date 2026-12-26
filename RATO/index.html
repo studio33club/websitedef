@@ -70,6 +70,13 @@ figcaption{flex:0 1 25rem;min-width:0}
 #flow::before{content:"";display:inline-block;width:.62em;height:.72em;margin-right:.55em;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
 #flow.va::before{clip-path:polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%)}
 #flow[hidden]{display:none}
+/* Menu sempre visibile, appoggiato sullo stipite destro */
+#menu{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:6;width:var(--jamb);background:var(--fg);color:var(--bg);display:flex;flex-direction:column;font:400 clamp(1.15rem,1.5vw,1.45rem)/1 Metamorphous,Grenze,serif}
+#menu a{display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;color:inherit;text-decoration:none;padding:1.05em 0;min-height:48px}
+#menu a+a{border-top:1px solid}
+#menu a:hover,#menu a[aria-current]{background:var(--bg);color:var(--fg);box-shadow:inset 0 0 0 2px var(--fg)}
+#menu a:focus-visible{outline:3px solid var(--bg);outline-offset:-6px}
+#menu a[aria-current]:focus-visible{outline-color:var(--fg)}
 /* Cartolina a schermo intero */
 .js .k img,.js .copertina img{cursor:zoom-in}
 #schermo{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;background:var(--bg);color:var(--fg);overflow:hidden}
@@ -97,11 +104,12 @@ figcaption{flex:0 1 25rem;min-width:0}
 @media (max-width:760px){
 body{--jamb:26px}
 .apre{min-height:74svh;padding-inline:3vw}
+#menu{width:32px;font-size:1.05rem}
 .salta{gap:.4rem 1.1rem;font-size:1.35rem}
 .copertina img{width:84vw;max-width:100%}
 h1{font-size:min(25vw,22vh)}
-.k,.k.d{--w:min(80vw,calc(78vh*var(--r)));display:block;padding-inline:0;margin:0 0 14vh;width:var(--w)}
-.serie+.k{margin-top:3vh}.k.s{margin-left:1.5vw}.k.d{margin-left:auto;margin-right:1.5vw}
+.k,.k.d{--w:min(77vw,calc(78vh*var(--r)));display:block;padding-inline:0;margin:0 0 14vh;width:var(--w)}
+.serie+.k{margin-top:3vh}.k.s{margin-left:1.5vw}.k.d{margin-left:auto;margin-right:15px}
 figcaption{padding:1.5rem .2rem 0}
 #schermo.con[open]{display:block;overflow-y:auto}
 #schermo.con img{width:min(100vw,calc(78vh*var(--r)));margin:0 auto}
@@ -125,7 +133,7 @@ body{transition:none}
 <body>
 <div class="stipite sx" aria-hidden="true"></div><div class="stipite dx" aria-hidden="true"></div>
 <div class="trave" aria-hidden="true"></div>
-<header class="apre">
+<header class="apre" id="inizio">
 <h1><span>Rato</span> <span>Karte</span></h1>
 <p>Special di Natale</p>
 <nav class="salta" aria-label="Serie"><a href="#more">#more</a><a href="#split">#split</a><a href="#bozic">#bozic</a></nav>
@@ -925,6 +933,7 @@ Dr. [?] Dimanche je serai à Karlovac.</p><p class="nota">[?] lettura incerta. [
 <a href="/">Buon Natale da Studio 33</a>
 </footer>
 <div class="trave" aria-hidden="true"></div>
+<nav id="menu" aria-label="Vai a"><a href="#inizio" aria-label="Torna all’inizio" title="Torna all’inizio"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 22V3M4 11l8-8 8 8"/></svg></a><a href="#more">#more</a><a href="#split">#split</a><a href="#bozic">#bozic</a></nav>
 <dialog id="schermo" aria-label="Cartolina a schermo intero">
 <img alt="">
 <div id="testo" tabindex="0" role="region" aria-label="Testo della cartolina"></div>
@@ -939,9 +948,14 @@ if(!('IntersectionObserver' in window)){document.documentElement.classList.remov
 var arriva=new IntersectionObserver(function(es){es.forEach(function(e){
 if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('in');arriva.unobserve(e.target)}
 })},{rootMargin:'0px 0px -12% 0px'});
+// Il menu segna la serie in cui ci si trova.
+var voci=[].slice.call(document.querySelectorAll('#menu a')),serie='inizio';
+[].forEach.call(document.querySelectorAll('main>.serie,main>.k'),function(x){if(x.id)serie=x.id;else x.serie=serie});
+function segna(x){var q=x.serie||(x.id==='inizio'?'inizio':'bozic');voci.forEach(function(a){
+if(a.hash==='#'+q)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
 // Lo sfondo prende il colore della cartolina al centro.
 var tinge=new IntersectionObserver(function(es){es.forEach(function(e){
-if(e.isIntersecting)body.dataset.tone=e.target.dataset.c||"b"
+if(e.isIntersecting){body.dataset.tone=e.target.dataset.c||"b";segna(e.target)}
 })},{rootMargin:'-50% 0px -49% 0px'});
 karte.forEach(function(k){arriva.observe(k);tinge.observe(k)});
 tinge.observe(document.querySelector('.apre'));tinge.observe(document.querySelector('.fine'));
@@ -958,6 +972,7 @@ b.addEventListener('click',function(){
 if(va)return stop();
 va=true;y=window.scrollY;if(y>=document.documentElement.scrollHeight-innerHeight-4)y=0;
 b.className='va';b.firstChild.textContent='Ferma';t0=performance.now();requestAnimationFrame(passo)});
+[].forEach.call(document.querySelectorAll('#menu a,.salta a'),function(a){a.addEventListener('click',function(){if(va)stop()})});
 ['wheel','touchmove'].forEach(function(n){addEventListener(n,function(){if(va)stop()},{passive:true})});
 addEventListener('keydown',function(e){if(va&&e.target!==b)stop()});
 // Un clic apre la cartolina a schermo intero. Si chiude con la X, con Esc,
