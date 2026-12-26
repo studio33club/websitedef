@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rato Karte. Special di Natale di Studio 33</title>
-<meta name="description" content="Cartoline di Spalato e di Natale, una dopo l’altra. Lo special natalizio di Studio 33.">
+<meta name="description" content="Cartoline di mare, di Spalato e di Natale, una dopo l’altra. Lo special natalizio di Studio 33.">
 <link rel="canonical" href="https://studio33club.com/RATO/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Rato Karte">
-<meta property="og:description" content="Cartoline di Spalato e di Natale, una dopo l’altra.">
+<meta property="og:description" content="Cartoline di mare, di Spalato e di Natale, una dopo l’altra.">
 <meta property="og:url" content="https://studio33club.com/RATO/">
 <meta property="og:image" content="https://studio33club.com/RATO/rato-karte-social.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -40,6 +40,8 @@ h1,.t,.fine p{font-family:Metamorphous,Grenze,serif;font-weight:400}
 h1{font-size:min(20vw,22vh);line-height:.92;letter-spacing:-.01em}
 h1 span{display:block}
 .apre p{font-size:clamp(1.25rem,2vw,1.8rem);margin-top:clamp(1.6rem,4vh,3rem)}
+.copertina{margin-top:clamp(2.2rem,6vh,4rem)}
+.copertina img{display:block;width:min(60vw,68vh);height:auto;box-shadow:0 2px 3px rgb(0 0 0/.3),0 22px 50px -12px rgb(0 0 0/.55)}
 .apre .rato+.rato{margin-top:1.5em}
 .apre .rato{max-width:31em;margin-top:1.3rem;font-size:clamp(1.25rem,1.75vw,1.6rem);line-height:1.38;text-wrap:pretty}
 main{overflow-x:clip}
@@ -55,6 +57,10 @@ figcaption{flex:0 1 25rem;min-width:0}
 .d figcaption{text-align:right}
 .t{font-size:clamp(1.7rem,2.7vw,2.7rem);line-height:1.12;text-wrap:balance}
 .r{font-size:clamp(1.15rem,1.45vw,1.45rem);line-height:1.3;margin-top:.7em;text-wrap:balance}
+/* Il testo scritto a mano sulla cartolina, sotto la didascalia */
+.m{white-space:pre-line;font-style:italic;font-size:clamp(1.15rem,1.4vw,1.4rem);line-height:1.35;margin-top:1em;padding-top:.9em;border-top:1px solid}
+.st{white-space:pre-line}
+#testo .m{display:none}
 .fine{min-height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:12vh 5vw 18vh}
 .fine p{font-size:min(12vw,9rem);line-height:1}
 .fine a{color:inherit;font-size:clamp(1.25rem,2vw,1.8rem);margin-top:2.2rem;padding:.4em;text-underline-offset:.22em;text-decoration-thickness:1px}
@@ -65,7 +71,7 @@ figcaption{flex:0 1 25rem;min-width:0}
 #flow.va::before{clip-path:polygon(0 0,35% 0,35% 100%,65% 100%,65% 0,100% 0,100% 100%,0 100%)}
 #flow[hidden]{display:none}
 /* Cartolina a schermo intero */
-.js .k img{cursor:zoom-in}
+.js .k img,.js .copertina img{cursor:zoom-in}
 #schermo{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;background:var(--bg);color:var(--fg);overflow:hidden}
 #schermo[open]{display:flex;align-items:center;justify-content:center;animation:apri .25s ease}
 #schermo::backdrop{background:none}
@@ -91,6 +97,8 @@ figcaption{flex:0 1 25rem;min-width:0}
 @media (max-width:760px){
 body{--jamb:26px}
 .apre{min-height:74svh;padding-inline:3vw}
+.salta{gap:.4rem 1.1rem;font-size:1.35rem}
+.copertina img{width:84vw;max-width:100%}
 h1{font-size:min(25vw,22vh)}
 .k,.k.d{--w:min(80vw,calc(78vh*var(--r)));display:block;padding-inline:0;margin:0 0 14vh;width:var(--w)}
 .serie+.k{margin-top:3vh}.k.s{margin-left:1.5vw}.k.d{margin-left:auto;margin-right:1.5vw}
@@ -120,12 +128,298 @@ body{transition:none}
 <header class="apre">
 <h1><span>Rato</span> <span>Karte</span></h1>
 <p>Special di Natale</p>
-<nav class="salta" aria-label="Serie"><a href="#split">#split</a><a href="#bozic">#bozic</a></nav>
+<nav class="salta" aria-label="Serie"><a href="#more">#more</a><a href="#split">#split</a><a href="#bozic">#bozic</a></nav>
 <p class="rato" lang="hr">Rato je gospodin iz Splita koji je cijeloga života skupljao razglednice i poštanske marke. Povodom Božića stavio je dio svoje zbirke svima na raspolaganje.</p>
 <p class="rato">Rato è un signore di Spalato che per tutta la vita ha collezionato cartoline e francobolli. In occasione del Natale ha messo a disposizione di tutti una parte della sua collezione.</p>
+<figure class="copertina" data-c="b"><img src="rato-copertina.webp" srcset="rato-copertina-m.webp 675w, rato-copertina.webp 1200w" sizes="(max-width:760px) 84vw, min(60vw, 68vh)" width="1200" height="1600" alt="Rato e Otto a Dubrava, Rovinj nello sfondo: un bambino sorridente in braccio a un signore dai capelli bianchi, su un disegno a matita della città" decoding="async"></figure>
 </header>
 <div class="trave" aria-hidden="true"></div>
 <main>
+<h2 class="serie" id="more">#more</h2>
+<figure class="k s" style="--r:1.4995;--dx:6.7vw;--rot:-0.56deg" data-c="r">
+<img src="more-01.webp" srcset="more-01-m.webp 900w, more-01.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Školski brod Jadran. Nave scuola Jadran" loading=lazy decoding="async">
+<figcaption lang="hr"><p class="t">Školski brod Jadran</p><p class=r>Nave scuola Jadran</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:3.6vw;--rot:-1.02deg" data-c="g">
+<img src="more-02.webp" srcset="more-02-m.webp 900w, more-02.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Genova. Panorama dal mare. 8 agosto 1909" loading=lazy decoding="async">
+<figcaption><p class="t">Genova. Panorama dal mare</p><p class=r>8 agosto 1909</p><p class="m" lang="it">8. VIII. 1909.</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="it">8. VIII. 1909.</p></div>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:4.8vw;--rot:2.07deg" data-c="b">
+<img src="more-03.webp" srcset="more-03-m.webp 900w, more-03.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Molo S. Carlo" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste. Molo S. Carlo</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.6669;--dx:6.2vw;--rot:-2.03deg" data-c="s">
+<img src="more-04.webp" srcset="more-04-m.webp 600w, more-04.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Helgoland. Leuchtturm bei Nacht. Helgoland, 17.–18. Juli 1914" loading=lazy decoding="async">
+<figcaption lang="de"><p class="t">Helgoland. Leuchtturm bei Nacht</p><p class=r>Helgoland, 17.–18. Juli 1914</p><p class="m" lang="de">17.–18. 7. 1914.</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="de">17.–18. 7. 1914.</p></div>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:1.5vw;--rot:0.92deg" data-c="r">
+<img src="more-05.webp" srcset="more-05-m.webp 600w, more-05.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Il veliero “Cutty Sark” a Greenwich. La storica nave clipper conservata a Greenwich, Londra" loading=lazy decoding="async">
+<figcaption><p class="t">Il veliero “Cutty Sark” a Greenwich</p><p class=r>La storica nave clipper conservata a Greenwich, Londra</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:7.0vw;--rot:0.67deg" data-c="g">
+<img src="more-06.webp" srcset="more-06-m.webp 900w, more-06.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Fiume. Bragozzi. 29 settembre 1906" loading=lazy decoding="async">
+<figcaption><p class="t">Fiume. Bragozzi</p><p class=r>29 settembre 1906</p><p class="m" lang="de">Fahren jetzt um 10h nach Lovrana
+Samstag 29. Sept. 1906
+Fiume</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="de">Fahren jetzt um 10h nach Lovrana
+Samstag 29. Sept. 1906
+Fiume</p></div>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:2.2vw;--rot:-1.91deg" data-c="b">
+<img src="more-07.webp" srcset="more-07-m.webp 600w, more-07.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Marseille. Fort St-Jean. La Tour Ronde. F. L." loading=lazy decoding="async">
+<figcaption lang="fr"><p class="t">Marseille. Fort St-Jean. La Tour Ronde</p><p class=r>F. L.</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:5.8vw;--rot:2.15deg" data-c="s">
+<img src="more-08.webp" srcset="more-08-m.webp 900w, more-08.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Regata di velieri. Yacht d’epoca in navigazione sotto vela" loading=lazy decoding="async">
+<figcaption><p class="t">Regata di velieri</p><p class=r>Yacht d’epoca in navigazione sotto vela</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:5.3vw;--rot:-1.26deg" data-c="r">
+<img src="more-09.webp" srcset="more-09-m.webp 600w, more-09.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Trieste. Faro della Vittoria" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste. Faro della Vittoria</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:2.9vw;--rot:-0.29deg" data-c="g">
+<img src="more-10.webp" srcset="more-10-m.webp 900w, more-10.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Costa adriatica. Crikvenica. Veduta costiera con barca a vela" loading=lazy decoding="async">
+<figcaption><p class="t">Costa adriatica. Crikvenica</p><p class=r>Veduta costiera con barca a vela</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:6.9vw;--rot:1.69deg" data-c="b">
+<img src="more-11.webp" srcset="more-11-m.webp 900w, more-11.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Genova. Il Porto. 25 febbraio 1902" loading=lazy decoding="async">
+<figcaption><p class="t">Genova. Il Porto</p><p class=r>25 febbraio 1902</p><p class="m" lang="de">25. 2. 1902
+Herzl. Gruß
+Elsa [?]</p></figcaption>
+<div class="scritto" hidden><p class="st">1807 Fotocromo - Milano</p><p class="mano">Scritto a mano</p><p class="tx" lang="de">25. 2. 1902
+Herzl. Gruß
+Elsa [?]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:0.8vw;--rot:-2.2deg" data-c="s">
+<img src="more-12.webp" srcset="more-12-m.webp 900w, more-12.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Hamburg. Indiahafen. Barco “Peiho”" loading=lazy decoding="async">
+<figcaption><p class="t">Hamburg. Indiahafen</p><p class=r>Barco “Peiho”</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:6.5vw;--rot:1.55deg" data-c="r">
+<img src="more-13.webp" srcset="more-13-m.webp 900w, more-13.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Full-rigged ship in open sea. Scena marina con veliero e scialuppa a remi" loading=lazy decoding="async">
+<figcaption><p class="t">Full-rigged ship in open sea</p><p class=r>Scena marina con veliero e scialuppa a remi</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:4.2vw;--rot:-0.09deg" data-c="g">
+<img src="more-14.webp" srcset="more-14-m.webp 900w, more-14.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Punto Franco. Punto Franco. Freihafen, 5 giugno 1906" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste. Punto Franco</p><p class=r>Punto Franco. Freihafen, 5 giugno 1906</p><p class="m" lang="it">5. VI. 06.</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="it">5. VI. 06.</p></div>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:4.2vw;--rot:-1.42deg" data-c="b">
+<img src="more-15.webp" srcset="more-15-m.webp 600w, more-15.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Uruguay. Faro en la Isla de Flores" loading=lazy decoding="async">
+<figcaption lang="es"><p class="t">Uruguay</p><p class=r>Faro en la Isla de Flores</p><p class="m" lang="es">Montevideo Obre 1º [?]/1903
+Equi[…] Langdon Urtubey [?]</p></figcaption>
+<div class="scritto" hidden><p class="st">Editores: G. Galli, Franco &amp; Cia, Montevideo 1041.</p><p class="mano">Scritto a mano</p><p class="tx" lang="es">Montevideo Obre 1º [?]/1903
+Equi[…] Langdon Urtubey [?]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:6.5vw;--rot:2.18deg" data-c="s">
+<img src="more-16.webp" srcset="more-16-m.webp 900w, more-16.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Barche a vela nella calma. Scena marinara, 1903" loading=lazy decoding="async">
+<figcaption><p class="t">Barche a vela nella calma</p><p class=r>Scena marinara, 1903</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:0.8vw;--rot:-1.8deg" data-c="r">
+<img src="more-17.webp" srcset="more-17-m.webp 600w, more-17.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Fünfmaster „R. C. Rickmers“. Nordenham. Grösstes Segelschiff der Welt. 5548 Reg.-Tons. Brutto" loading=lazy decoding="async">
+<figcaption lang="de"><p class="t">Fünfmaster „R. C. Rickmers“. Nordenham</p><p class=r>Grösstes Segelschiff der Welt. 5548 Reg.-Tons. Brutto</p><p class="m" lang="hr">Nordenham 23/9.
+Pozdrav sviju [?] […]
+Jovo</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="hr">Nordenham 23/9.
+Pozdrav sviju [?] […]
+Jovo</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k d" style="--r:0.6669;--dx:6.9vw;--rot:0.48deg" data-c="g">
+<img src="more-18.webp" srcset="more-18-m.webp 600w, more-18.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Lussinpiccolo. Cigale" loading=lazy decoding="async">
+<figcaption><p class="t">Lussinpiccolo. Cigale</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:2.9vw;--rot:1.1deg" data-c="b">
+<img src="more-19.webp" srcset="more-19-m.webp 900w, more-19.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Il Porto" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste. Il Porto</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:5.3vw;--rot:-2.1deg" data-c="s">
+<img src="more-20.webp" srcset="more-20-m.webp 900w, more-20.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Monaco. La Condamine. 1904" loading=lazy decoding="async">
+<figcaption><p class="t">Monaco. La Condamine</p><p class=r>1904</p><p class="m" lang="it">Viaggio felicissimo, partiamo per Marsiglia
+affezionato [?] […]</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="it">Viaggio felicissimo, partiamo per Marsiglia
+affezionato [?] […]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:5.8vw;--rot:1.99deg" data-c="r">
+<img src="more-21.webp" srcset="more-21-m.webp 900w, more-21.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Il brigantino “Splendido” di Ivo Višin. Yugoslavia, Europa 1982. Primo giorno d’emissione, 5 maggio 1982" loading=lazy decoding="async">
+<figcaption><p class="t">Il brigantino “Splendido” di Ivo Višin</p><p class=r>Yugoslavia, Europa 1982. Primo giorno d’emissione, 5 maggio 1982</p></figcaption>
+<div class="scritto" hidden><p class="st">Prvi dan. 11101 Beograd, 5.5.1982</p></div>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:2.2vw;--rot:-0.84deg" data-c="g">
+<img src="more-22.webp" srcset="more-22-m.webp 900w, more-22.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Barison. Stab. Cromolit. V. Stranschi" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste</p><p class=r>Barison. Stab. Cromolit. V. Stranschi</p><p class="m" lang="it">31/8/99 [?]
+Saluto da Trieste
+Slavko [?]</p></figcaption>
+<div class="scritto" hidden><p class="st">Riproduzione vietata. Serie I, N. 1. Proprietà artistica dello Stab. Cromolit. V. Stranschi, edit. Trieste</p><p class="mano">Scritto a mano</p><p class="tx" lang="it">31/8/99 [?]
+Saluto da Trieste
+Slavko [?]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:7.0vw;--rot:-0.75deg" data-c="b">
+<img src="more-23.webp" srcset="more-23-m.webp 900w, more-23.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Palermo. Il monte Pellegrino. 1904" loading=lazy decoding="async">
+<figcaption><p class="t">Palermo. Il monte Pellegrino</p><p class=r>1904</p><p class="m" lang="de">9. 4. 04. [?]
+Besten Dank für freundliche Karte mit dem Boulevard von Raincy [?]. Hier ist es aber auch schön. 1000 Gr[üße]
+Ihr F. A. […]</p></figcaption>
+<div class="scritto" hidden><p class="st">[…] 13719 Devaux Paris</p><p class="mano">Scritto a mano</p><p class="tx" lang="de">9. 4. 04. [?]
+Besten Dank für freundliche Karte mit dem Boulevard von Raincy [?]. Hier ist es aber auch schön. 1000 Gr[üße]
+Ihr F. A. […]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k d" style="--r:0.6669;--dx:1.5vw;--rot:1.95deg" data-c="s">
+<img src="more-24.webp" srcset="more-24-m.webp 600w, more-24.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Statue of Liberty, New York. Illustrated Postal Card Co., 1905" loading=lazy decoding="async">
+<figcaption lang="en"><p class="t">Statue of Liberty, New York</p><p class=r>Illustrated Postal Card Co., 1905</p><p class="m" lang="de">New York 29 Juni 1905. [?]
+Liebe Großmutter, Großvater [?].
+Wir haben gerade […] nach dem […] u. Epstein [?] von […]. Viele [?] Grüße u. Küsse von […] Heine [?] Robert [?] […] Adolf [?]
+auch Mama u. Papa [?]
+u. Onkel Robert</p></figcaption>
+<div class="scritto" hidden><p class="st">No. 110. Pub. by Illustrated Postal Card Co., 233 Broadway</p><p class="mano">Scritto a mano</p><p class="tx" lang="de">New York 29 Juni 1905. [?]
+Liebe Großmutter, Großvater [?].
+Wir haben gerade […] nach dem […] u. Epstein [?] von […]. Viele [?] Grüße u. Küsse von […] Heine [?] Robert [?] […] Adolf [?]
+auch Mama u. Papa [?]
+u. Onkel Robert</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:6.2vw;--rot:-2.13deg" data-c="r">
+<img src="more-25.webp" srcset="more-25-m.webp 600w, more-25.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Barca a vela lungo la costa. Veduta costiera con imbarcazione a vela" loading=lazy decoding="async">
+<figcaption><p class="t">Barca a vela lungo la costa</p><p class=r>Veduta costiera con imbarcazione a vela</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:4.8vw;--rot:1.18deg" data-c="g">
+<img src="more-26.webp" srcset="more-26-m.webp 900w, more-26.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Lanterna" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste. Lanterna</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:3.6vw;--rot:0.38deg" data-c="b">
+<img src="more-27.webp" srcset="more-27-m.webp 900w, more-27.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Genova. Nel porto. Con francobollo d’epoca" loading=lazy decoding="async">
+<figcaption><p class="t">Genova. Nel porto</p><p class=r>Con francobollo d’epoca</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:6.7vw;--rot:-1.74deg" data-c="s">
+<img src="more-28.webp" srcset="more-28-m.webp 900w, more-28.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Lindau i. B. Hafeneinfahrt. Dr. Trenkler Co., Leipzig. (7749)" loading=lazy decoding="async">
+<figcaption lang="de"><p class="t">Lindau i. B. Hafeneinfahrt</p><p class=r>Dr. Trenkler Co., Leipzig. (7749)</p><p class="m" lang="hr">Kolovoz 1903.</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="hr">Kolovoz 1903.</p></div>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:0.0vw;--rot:2.19deg" data-c="r">
+<img src="more-29.webp" srcset="more-29-m.webp 900w, more-29.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Bragozzi nell’Adriatico" loading=lazy decoding="async">
+<figcaption><p class="t">Bragozzi nell’Adriatico</p><p class="m" lang="hr">vidite li velikog bronzina [?]?!</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="hr">vidite li velikog bronzina [?]?!</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:6.7vw;--rot:-1.49deg" data-c="g">
+<img src="more-30.webp" srcset="more-30-m.webp 900w, more-30.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Canale Grande. Canale. Kanal" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste. Canale Grande</p><p class=r>Canale. Kanal</p><p class="m" lang="de">Gruss aus [Trieste]
+
+Fröhliche Ostern
+Gaderit [?]</p></figcaption>
+<div class="scritto" hidden><p class="mano">Scritto a mano</p><p class="tx" lang="de">Gruss aus [Trieste]
+
+Fröhliche Ostern
+Gaderit [?]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:3.6vw;--rot:0.0deg" data-c="b">
+<img src="more-31.webp" srcset="more-31-m.webp 900w, more-31.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Marseille. Fort St-Jean. 1903" loading=lazy decoding="async">
+<figcaption lang="fr"><p class="t">Marseille. Fort St-Jean</p><p class=r>1903</p><p class="m" lang="fr">Marseille 25/12 03
+Je reçois votre carte postale – merci – suis très content –
+Roure [?]
+
+Cher Monsieur
+Merci de votre petit mot – ne vous donnez pas la peine de m’écrire à Marseille car je pars pour Paris ce soir. Je suis très peiné de vous savoir malade et fais des vœux pour votre complet rétablissement. Croyez à ma sincère amitié.
+Roure [?]</p></figcaption>
+<div class="scritto" hidden><p class="st">E. A. 8, R. Jeune-Anacharsis</p><p class="mano">Scritto a mano</p><p class="tx" lang="fr">Marseille 25/12 03
+Je reçois votre carte postale – merci – suis très content –
+Roure [?]
+
+Cher Monsieur
+Merci de votre petit mot – ne vous donnez pas la peine de m’écrire à Marseille car je pars pour Paris ce soir. Je suis très peiné de vous savoir malade et fais des vœux pour votre complet rétablissement. Croyez à ma sincère amitié.
+Roure [?]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:4.8vw;--rot:1.48deg" data-c="s">
+<img src="more-32.webp" srcset="more-32-m.webp 900w, more-32.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Crikvenica. Veduta con barca a vela" loading=lazy decoding="async">
+<figcaption><p class="t">Crikvenica</p><p class=r>Veduta con barca a vela</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:6.2vw;--rot:-2.19deg" data-c="r">
+<img src="more-33.webp" srcset="more-33-m.webp 900w, more-33.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Pola. Navi in riserva. Schiffe in I. Reserve. Bastimenti in I. Riserva" loading=lazy decoding="async">
+<figcaption><p class="t">Pola. Navi in riserva</p><p class=r>Schiffe in I. Reserve. Bastimenti in I. Riserva</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:1.5vw;--rot:1.75deg" data-c="g">
+<img src="more-34.webp" srcset="more-34-m.webp 900w, more-34.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Genova. Panorama. Città e Porto. 11 gennaio 1902" loading=lazy decoding="async">
+<figcaption><p class="t">Genova. Panorama</p><p class=r>Città e Porto. 11 gennaio 1902</p><p class="m" lang="hr">11/1 1902
+Velika hvala, i srdačno ti nazivlja svako dobro, pozdravljajući tvoj prijatelj Cvitanić [?]
+sa Nikom [?]</p></figcaption>
+<div class="scritto" hidden><p class="st">50 - Genova - Panorama - Città e Porto. […] Napoli</p><p class="mano">Scritto a mano</p><p class="tx" lang="hr">11/1 1902
+Velika hvala, i srdačno ti nazivlja svako dobro, pozdravljajući tvoj prijatelj Cvitanić [?]
+sa Nikom [?]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:7.0vw;--rot:-0.39deg" data-c="b">
+<img src="more-35.webp" srcset="more-35-m.webp 600w, more-35.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Three-masted sailing ship at sea. Veliero a tre alberi in navigazione" loading=lazy decoding="async">
+<figcaption><p class="t">Three-masted sailing ship at sea</p><p class=r>Veliero a tre alberi in navigazione</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:2.2vw;--rot:-1.18deg" data-c="s">
+<img src="more-36.webp" srcset="more-36-m.webp 900w, more-36.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Fanale. Leuchtturm" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste</p><p class=r>Fanale. Leuchtturm</p></figcaption>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:5.8vw;--rot:2.12deg" data-c="r">
+<img src="more-37.webp" srcset="more-37-m.webp 600w, more-37.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Lussinpiccolo. Val Cigale. Lussinpiccolo. Cigale (Mali Lošinj)" loading=lazy decoding="async">
+<figcaption><p class="t">Lussinpiccolo. Val Cigale</p><p class=r>Lussinpiccolo. Cigale (Mali Lošinj)</p></figcaption>
+</figure>
+<figure class="k d" style="--r:0.6669;--dx:5.3vw;--rot:-1.95deg" data-c="g">
+<img src="more-38.webp" srcset="more-38-m.webp 600w, more-38.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="81. Raz de Sein. Le Phare de la Vieille" loading=lazy decoding="async">
+<figcaption lang="fr"><p class="t">81. Raz de Sein</p><p class=r>Le Phare de la Vieille</p></figcaption>
+<div class="scritto" hidden><p class="st">Le Phare de la Vieille, commencé en 1883 [?] et allumé en 1887 - ND.</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k s" style="--r:0.6669;--dx:2.9vw;--rot:0.76deg" data-c="b">
+<img src="more-39.webp" srcset="more-39-m.webp 600w, more-39.webp 1067w" sizes="(max-width:760px) 80vw, min(52vw, 57vh)" width="1067" height="1600" alt="Die Wacht an der Adria!. Ludwig Hecht. A. Hartmann" loading=lazy decoding="async">
+<figcaption lang="de"><p class="t">Die Wacht an der Adria!</p><p class=r>Ludwig Hecht. A. Hartmann</p></figcaption>
+<div class="scritto" hidden><p class="st">Adria! Du schöne Treue,
+Die mein Österreich schäumend küßt,
+Spiegelbild von Himmelsbläue,
+Adria! Sei mir gegrüßt!
+
+Nach Triesten’s weißen Mauern,
+Österreich’s schönster Kronenzier,
+Meineidsfinger nach Dir lauern,
+Feiler Schufte, eckle Gier!
+
+Doch schon ist der Stahl geschliffen
+Und es grollt das Strafgericht!
+Blitze zucken von den Riffen!....
+Kraß zerschellt der feige Wicht!
+
+Ludwig Hecht.</p></div>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:6.9vw;--rot:0.84deg" data-c="s">
+<img src="more-40.webp" srcset="more-40-m.webp 900w, more-40.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Porto e città" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste. Porto e città</p><p class="m" lang="it">Trst, 29. VIII. 897. [?]
+Oggi parto! Saluti da Trieste!
+[…]</p></figcaption>
+<div class="scritto" hidden><p class="st">[…] &amp; Jonas, Dresd[en]</p><p class="mano">Scritto a mano</p><p class="tx" lang="it">Trst, 29. VIII. 897. [?]
+Oggi parto! Saluti da Trieste!
+[…]</p><p class="nota">[?] lettura incerta. […] parte illeggibile o coperta.</p></div>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:0.7vw;--rot:-1.99deg" data-c="r">
+<img src="more-41.webp" srcset="more-41-m.webp 900w, more-41.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Pančevo. Leuchttürme an der Donau. Pancsova, Temes-Duna torkolat világító tornyai. Leuchttürme an der Donau" loading=lazy decoding="async">
+<figcaption><p class="t">Pančevo. Leuchttürme an der Donau</p><p class=r>Pancsova, Temes-Duna torkolat világító tornyai. Leuchttürme an der Donau</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:6.5vw;--rot:2.1deg" data-c="g">
+<img src="more-42.webp" srcset="more-42-m.webp 900w, more-42.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Traditional sailing vessel. Imbarcazione tradizionale a vela" loading=lazy decoding="async">
+<figcaption><p class="t">Traditional sailing vessel</p><p class=r>Imbarcazione tradizionale a vela</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:4.2vw;--rot:-1.11deg" data-c="b">
+<img src="more-43.webp" srcset="more-43-m.webp 900w, more-43.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Trieste. Porto vecchio" loading=lazy decoding="async">
+<figcaption><p class="t">Trieste. Porto vecchio</p></figcaption>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:4.2vw;--rot:-0.47deg" data-c="s">
+<img src="more-44.webp" srcset="more-44-m.webp 900w, more-44.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Cannes. La Pointe de l’Esterel. (Contrejour). LL." loading=lazy decoding="async">
+<figcaption><p class="t">Cannes. La Pointe de l’Esterel</p><p class=r>(Contrejour). LL.</p></figcaption>
+<div class="scritto" hidden><p class="st">152</p></div>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:6.5vw;--rot:1.8deg" data-c="r">
+<img src="more-45.webp" srcset="more-45-m.webp 900w, more-45.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Ivo Višin (1806–1868). Europa 1982. Cartolina maximum con mappa delle Bocche di Cattaro, 5 maggio 1982" loading=lazy decoding="async">
+<figcaption><p class="t">Ivo Višin (1806–1868). Europa 1982</p><p class=r>Cartolina maximum con mappa delle Bocche di Cattaro, 5 maggio 1982</p></figcaption>
+<div class="scritto" hidden><p class="st">Disegno topografico del Canale di Cattaro descritto dal Padre Coronelli in Venezia l’anno MDCLXXXVIII</p></div>
+</figure>
+<figure class="k d" style="--r:1.4995;--dx:0.8vw;--rot:-2.18deg" data-c="g">
+<img src="more-46.webp" srcset="more-46-m.webp 900w, more-46.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Leuchtturm bei Nacht im Sturm. Dramatische Nachtszene mit Passagierdampfer" loading=lazy decoding="async">
+<figcaption lang="de"><p class="t">Leuchtturm bei Nacht im Sturm</p><p class=r>Dramatische Nachtszene mit Passagierdampfer</p></figcaption>
+</figure>
+<figure class="k s" style="--r:1.4995;--dx:6.9vw;--rot:1.42deg" data-c="b">
+<img src="more-47.webp" srcset="more-47-m.webp 900w, more-47.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Veliero al tramonto. Scena marina con veliero d’epoca al calar del sole" loading=lazy decoding="async">
+<figcaption><p class="t">Veliero al tramonto</p><p class=r>Scena marina con veliero d’epoca al calar del sole</p></figcaption>
+</figure>
+<div class="trave" aria-hidden="true"></div>
 <h2 class="serie" id="split">#split</h2>
 <figure class="k s" style="--r:1.4995;--dx:6.7vw;--rot:-0.56deg" data-c="b">
 <img src="split-01.webp" srcset="split-01-m.webp 900w, split-01.webp 1600w" sizes="(max-width:760px) 80vw, min(52vw, 129vh)" width="1600" height="1067" alt="Spalato. La Riva e Monte Marian" loading=lazy decoding="async">
@@ -671,7 +965,7 @@ addEventListener('keydown',function(e){if(va&&e.target!==b)stop()});
 var s=document.getElementById('schermo'),si=s.querySelector('img'),te=document.getElementById('testo'),radice=document.documentElement;
 if(s.showModal){
 if(history.state&&history.state.karta)history.replaceState(null,'');
-karte.forEach(function(k){
+karte.concat(document.querySelector('.copertina')).forEach(function(k){
 var im=k.querySelector('img');
 im.tabIndex=0;im.setAttribute('role','button');im.setAttribute('aria-label','Apri a schermo intero: '+im.alt);
 function apri(){
