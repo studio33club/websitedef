@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rato Karte. Special di Natale di Studio 33</title>
-<meta name="description" content="Cartoline di mare, di Spalato e di Natale, una dopo l’altra. Lo special natalizio di Studio 33.">
+<meta name="description" content="Cartoline di mare, di Spalato e di Natale, una dopo l’altra, e una raccolta di francobolli. Lo special natalizio di Studio 33.">
 <link rel="canonical" href="https://studio33club.com/RATO/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Rato Karte">
-<meta property="og:description" content="Cartoline di mare, di Spalato e di Natale, una dopo l’altra.">
+<meta property="og:description" content="Cartoline di mare, di Spalato e di Natale, una dopo l’altra, e una raccolta di francobolli.">
 <meta property="og:url" content="https://studio33club.com/RATO/">
 <meta property="og:image" content="https://studio33club.com/RATO/rato-karte-social.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -28,6 +28,7 @@ body{--bg:#0d4a76;--fg:#f5f2e9;--jamb:clamp(44px,5vw,84px);background:var(--bg);
 [data-tone=b]{--bg:#0d4a76;--fg:#f5f2e9}
 [data-tone=g]{--fg:#f5f2e9;--bg:#17493a}
 [data-tone=r]{--fg:#f5f2e9;--bg:#6d1626}
+[data-tone=n]{--bg:#17181c;--fg:#efe8d6}
 [data-tone=s]{--bg:#e9e6db;--fg:#0b3352}
 /* La cornice: stipiti e architravi a pleter, come nelle chiese altomedievali dalmate */
 .stipite{position:absolute;top:0;bottom:0;width:var(--jamb);pointer-events:none}
@@ -57,6 +58,24 @@ figcaption{flex:0 1 25rem;min-width:0}
 .d figcaption{text-align:right}
 .t{font-size:clamp(1.7rem,2.7vw,2.7rem);line-height:1.12;text-wrap:balance}
 .r{font-size:clamp(1.15rem,1.45vw,1.45rem);line-height:1.3;margin-top:.7em;text-wrap:balance}
+/* Francobolli: pagine d'album dritte, in griglia, dentro una cornice dentellata */
+.sotto{text-align:center;font-size:clamp(1.4rem,2.2vw,2rem);margin-top:-3vh}
+.paese{font-family:Metamorphous,Grenze,serif;font-weight:400;font-size:clamp(1.7rem,2.7vw,2.7rem);text-align:center;margin:9vh 1rem 5vh}
+.album{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9vh clamp(1.6rem,3.2vw,3.6rem);padding-inline:clamp(1.6rem,3.6vw,4rem)}
+.dent{--d:14px;background:#f3ecdb;padding:calc(var(--d)*1.25);-webkit-mask:radial-gradient(circle at 50% 50%,#0000 calc(var(--d)*.31),#000 calc(var(--d)*.34)) calc(var(--d)/-2) calc(var(--d)/-2)/var(--d) var(--d) round,linear-gradient(#000 0 0) center/calc(100% - var(--d)*1.1) calc(100% - var(--d)*1.1) no-repeat;mask:radial-gradient(circle at 50% 50%,#0000 calc(var(--d)*.31),#000 calc(var(--d)*.34)) calc(var(--d)/-2) calc(var(--d)/-2)/var(--d) var(--d) round,linear-gradient(#000 0 0) center/calc(100% - var(--d)*1.1) calc(100% - var(--d)*1.1) no-repeat}
+.dent img{display:block;width:100%;height:auto}
+.f figcaption{padding-top:1.3rem}
+.f .t{font-size:clamp(1.35rem,1.8vw,1.8rem)}
+.f .r{margin-top:.4em}
+.file{list-style:none;padding:0;margin-top:.9em;padding-top:.8em;border-top:1px solid;font-size:clamp(1.1rem,1.25vw,1.25rem);line-height:1.35}
+.file li+li{margin-top:.4em}
+#testo .file{font-size:1.25rem}
+.js .f .dent{opacity:0;transform:translateY(9vh);transition:opacity .7s ease,transform 1.1s cubic-bezier(.16,.8,.24,1)}
+.js .f.in .dent{opacity:1;transform:none}
+.js .f.in figcaption{opacity:1}
+.js .f img{cursor:zoom-in}
+@media (max-width:1100px){.album{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.album{grid-template-columns:minmax(0,1fr);gap:9vh;padding-inline:.4rem 14px}.f figcaption{padding-top:1rem}}
 /* Il testo scritto a mano sulla cartolina, sotto la didascalia */
 .m{white-space:pre-line;font-style:italic;font-size:clamp(1.15rem,1.4vw,1.4rem);line-height:1.35;margin-top:1em;padding-top:.9em;border-top:1px solid}
 .st{white-space:pre-line}
@@ -105,7 +124,7 @@ figcaption{flex:0 1 25rem;min-width:0}
 body{--jamb:26px}
 .apre{min-height:74svh;padding-inline:3vw}
 #menu{width:32px;font-size:1.05rem}
-.salta{gap:.4rem 1.1rem;font-size:1.35rem}
+.salta{max-width:13rem;gap:.4rem 1.1rem;font-size:1.35rem}
 .copertina img{width:84vw;max-width:100%}
 h1{font-size:min(25vw,22vh)}
 .k,.k.d{--w:min(77vw,calc(78vh*var(--r)));display:block;padding-inline:0;margin:0 0 14vh;width:var(--w)}
@@ -126,7 +145,9 @@ body{transition:none}
 #schermo[open]{animation:none}
 .js .k img,.js figcaption{transition:opacity .4s;transform:rotate(var(--rot))}
 .js figcaption{transform:none}
+.js .f .dent{transform:none;transition:opacity .4s}
 }
+@media (max-height:560px){#menu{font-size:.95rem}#menu a{padding:.45em 0;min-height:36px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -136,7 +157,7 @@ body{transition:none}
 <header class="apre" id="inizio">
 <h1><span>Rato</span> <span>Karte</span></h1>
 <p>Special di Natale</p>
-<nav class="salta" aria-label="Serie"><a href="#more">#more</a><a href="#split">#split</a><a href="#bozic">#bozic</a></nav>
+<nav class="salta" aria-label="Serie"><a href="#more">#more</a><a href="#split">#split</a><a href="#bozic">#bozic</a><a href="#marke">#marke</a></nav>
 <p class="rato" lang="hr">Rato je gospodin iz Splita koji je cijeloga života skupljao razglednice i poštanske marke. Povodom Božića stavio je dio svoje zbirke svima na raspolaganje.</p>
 <p class="rato">Rato è un signore di Spalato che per tutta la vita ha collezionato cartoline e francobolli. In occasione del Natale ha messo a disposizione di tutti una parte della sua collezione.</p>
 <figure class="copertina" data-c="b"><img src="rato-copertina.webp" srcset="rato-copertina-m.webp 675w, rato-copertina.webp 1200w" sizes="(max-width:760px) 84vw, min(60vw, 68vh)" width="1200" height="1600" alt="Rato e Otto a Dubrava, Rovinj nello sfondo: un bambino sorridente in braccio a un signore dai capelli bianchi, su un disegno a matita della città" decoding="async"></figure>
@@ -926,6 +947,89 @@ Dr. [?] Dimanche je serai à Karlovac.</p><p class="nota">[?] lettura incerta. [
 <img src="karta-40.webp" srcset="karta-40-m.webp 675w, karta-40.webp 1200w" sizes="(max-width:760px) 80vw, min(52vw, 64vh)" width="1200" height="1600" alt="Maria, Giuseppe e i pastori attorno alla mangiatoia; due angeli e la stella alla finestra" loading=lazy decoding="async">
 <figcaption lang="hr"><p class="t">Sretan Božić i Nova Godina!</p></figcaption>
 </figure>
+<div class="trave" aria-hidden="true"></div>
+<section class="marche" data-c="n">
+<h2 class="serie" id="marke">#marke</h2>
+<p class="sotto">Francobolli</p>
+<h3 class="paese">Antichi Stati italiani</h3>
+<div class="album">
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-01.webp" srcset="marke-01-m.webp 675w, marke-01.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Regno di Sardegna. Francobolli e cavallini antichi. Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Regno di Sardegna</p><p class="r">Francobolli e cavallini antichi</p><ul class="file"><li>I fila (1855-1863): 20 C. (azzurro)</li><li>II fila (1861-1862): Giornali e Stampe (1-2 C.)</li><li>III-IV fila (1819-1836): Cavallini sardi (25 C.)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-02.webp" srcset="marke-02-m.webp 675w, marke-02.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Regno di Sardegna. Francobolli antichi (1855-1863). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Regno di Sardegna</p><p class="r">Francobolli antichi (1855-1863)</p><ul class="file"><li>I-II fila: 5 Centesimi (C. CINQUE, verde)</li><li>III-IV fila: 10 Centesimi (C. DIECI, bistro/bruno)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-03.webp" srcset="marke-03-m.webp 675w, marke-03.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Regno di Sardegna. Francobolli antichi (1855-1863). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Regno di Sardegna</p><p class="r">Francobolli antichi (1855-1863)</p><ul class="file"><li>I fila: 20 C.</li><li>II fila: 20 C. e 40 C.</li><li>III fila: 40 C. e 80 C.</li><li>IV fila: 80 C., 3 Lire e 5 C.</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-04.webp" srcset="marke-04-m.webp 675w, marke-04.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Ducato di Modena. Francobolli antichi (1852-1859). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Ducato di Modena</p><p class="r">Francobolli antichi (1852-1859)</p><ul class="file"><li>I fila (1852): 10 C. (rosa), 40 C. (azzurro)</li><li>II fila (1852): 10 C. (grigio), 15 C. (giallo), 25 C. (camoscio)</li><li>III fila (1852): 5 C. (verde)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-05.webp" srcset="marke-05-m.webp 675w, marke-05.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Ducato di Parma. Francobolli antichi (1852-1859). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Ducato di Parma</p><p class="r">Francobolli antichi (1852-1859)</p><ul class="file"><li>I fila (1852): 5, 10 Cent.</li><li>II fila (1852-1857): 15, 25 Cent.</li><li>III fila (1859): 5, 10, 40, 60 Cent.</li><li>IV fila (1859): 6, 9 Cent.</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-06.webp" srcset="marke-06-m.webp 675w, marke-06.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Governo Provvisorio delle Romagne. Francobolli antichi (1859). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Governo Provvisorio delle Romagne</p><p class="r">Francobolli antichi (1859)</p><ul class="file"><li>I fila: ½ Bai., 1 Bai., 2 Bai., 4 Bai., 5 Bai.</li><li>II fila: 6 Bai., 8 Bai., 20 Bai.</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-07.webp" srcset="marke-07-m.webp 675w, marke-07.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Granducato di Toscana. Francobolli antichi (1851-1860). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Granducato di Toscana</p><p class="r">Francobolli antichi (1851-1860)</p><ul class="file"><li>I fila (1851-1852): Marzocco (1, 2, 4, 6 Crazie)</li><li>II fila (1860): Stemma (5, 10 Cent.)</li><li>III fila (1860): Stemma (20, 40 Cent.)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-08.webp" srcset="marke-08-m.webp 675w, marke-08.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Stato Pontificio. Francobolli antichi (1852-1868). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Stato Pontificio</p><p class="r">Francobolli antichi (1852-1868)</p><ul class="file"><li>I fila (1867-1868): Centesimi (2-5-10-40-80 C.)</li><li>II fila (1852-1867): 2 Baiocchi</li><li>III fila (1852-1867): 3 e 5 Baiocchi</li><li>IV fila (1852-1867): 8 Baiocchi</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-09.webp" srcset="marke-09-m.webp 675w, marke-09.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Regno delle Due Sicilie (Sicilia). Francobolli antichi (1859). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Regno delle Due Sicilie (Sicilia)</p><p class="r">Francobolli antichi (1859)</p><ul class="file"><li>I fila: 1 Grano (verde), 2 Grani (azzurro)</li><li>II fila: 20 Grani</li></ul></figcaption>
+</figure>
+</div>
+<h3 class="paese">Francia</h3>
+<div class="album">
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-10.webp" srcset="marke-10-m.webp 675w, marke-10.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Emissioni classiche Cérès e Napoleone III (1849-1860). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Emissioni classiche Cérès e Napoleone III (1849-1860)</p><ul class="file"><li>10 C. bistro (n. 1)</li><li>15 C. verde (n. 2)</li><li>1 Fr. rosso carminio (n. 7)</li><li>80 C. carminio (n. 17)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-11.webp" srcset="marke-11-m.webp 675w, marke-11.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Secondo Impero, Napoleone III (1853-1867). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Secondo Impero, Napoleone III (1853-1867)</p><ul class="file"><li>I fila (1853-1860): 10 C. bistro (tre esemplari, n. 12 I)</li><li>II fila (1853-1867): 20 C. azzurro (cinque esemplari, n. 13)</li><li>III fila (1853-1860): 40 C. arancio (quattro esemplari, n. 14)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-12.webp" srcset="marke-12-m.webp 675w, marke-12.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Secondo Impero, Napoleone III (1853-1867). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Secondo Impero, Napoleone III (1853-1867)</p><ul class="file"><li>I fila (1853-1860): 5 C. verde (Napoleone III)</li><li>II fila (1853-1867): 20 C. azzurro (Napoleone III, quattro esemplari)</li><li>III fila (1853-1860): 80 C. carminio</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-13.webp" srcset="marke-13-m.webp 675w, marke-13.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Emissioni classiche Cérès e Napoleone III (1850-1872). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Emissioni classiche Cérès e Napoleone III (1850-1872)</p><ul class="file"><li>I fila: 2 C. rosso bruno (n. 37), 5 C. verde (n. 39c), 20 C. azzurro (n. 41 I)</li><li>II fila: 40 C. arancio (n. 43a)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-14.webp" srcset="marke-14-m.webp 675w, marke-14.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Terza Repubblica, emissione Cérès (1870-1876). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Terza Repubblica, emissione Cérès (1870-1876)</p><ul class="file"><li>I fila (1870-1872): 1 C. verde (n. 45), 2 C. rosso (n. 46), 5 C. verde (n. 48a), 25 C. azzurro (n. 51)</li><li>II fila (1870-1872): 30 C. bruno (n. 54), 80 C. carminio (n. 55)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-15.webp" srcset="marke-15-m.webp 675w, marke-15.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Tipo Sage non dentellati (1876-1878). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Tipo Sage non dentellati (1876-1878)</p><ul class="file"><li>I fila: 2 C. verde (n. 57 ND), 5 C. verde (n. 59 ND), 10 C. verde (n. 60 ND)</li><li>II fila: 25 C. azzurro (n. 62 ND), 20 C. bruno (n. 63 ND), 2 Fr. bruno (n. 69 ND)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-16.webp" srcset="marke-16-m.webp 675w, marke-16.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Tipo Sage dentellati (1876-1878). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Tipo Sage dentellati (1876-1878)</p><ul class="file"><li>I fila (1876-1877): 2 C. verde (n. 57 I), 5 C. verde (n. 59 I), 10 C. verde (n. 60 I)</li><li>II fila (1876-1878): 2 C. (n. 57 II), 5 C. con annullo, 1 Fr. verde oliva (due esemplari, n. 67 II)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-17.webp" srcset="marke-17-m.webp 675w, marke-17.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Segnatasse Chiffre-Taxe (1859-1882). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Segnatasse Chiffre-Taxe (1859-1882)</p><ul class="file"><li>I fila (1859-1871): 10 C. nero (n. 2), 60 C. azzurro (n. 7)</li><li>II fila (1871-1882): 20 C. (n. 17), 1 Fr. (n. 24), 2 Fr. (due esemplari, n. 25 e 40)</li></ul></figcaption>
+</figure>
+<figure class="f" data-c="n">
+<div class="dent"><img src="marke-18.webp" srcset="marke-18-m.webp 675w, marke-18.webp 1200w" sizes="(max-width:760px) 74vw, (max-width:1100px) 38vw, 25vw" width="1200" height="1600" alt="Francia. Emissioni monumenti e paesaggi (1929-1933). Pagina d’album" loading=lazy decoding="async"></div>
+<figcaption><p class="t">Francia</p><p class="r">Emissioni monumenti e paesaggi (1929-1933)</p><ul class="file"><li>I fila (1929-1933): 5 Fr. (Mont Saint-Michel), 10 Fr. (La Rochelle, due esemplari)</li><li>II fila (1929-1930): 20 Fr. (Pont du Gard, tre esemplari)</li></ul></figcaption>
+</figure>
+</div>
+</section>
 </main>
 <div class="trave" aria-hidden="true"></div>
 <footer class="fine">
@@ -933,7 +1037,7 @@ Dr. [?] Dimanche je serai à Karlovac.</p><p class="nota">[?] lettura incerta. [
 <a href="/">Buon Natale da Studio 33</a>
 </footer>
 <div class="trave" aria-hidden="true"></div>
-<nav id="menu" aria-label="Vai a"><a href="#inizio" aria-label="Torna all’inizio" title="Torna all’inizio"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 22V3M4 11l8-8 8 8"/></svg></a><a href="#more">#more</a><a href="#split">#split</a><a href="#bozic">#bozic</a></nav>
+<nav id="menu" aria-label="Vai a"><a href="#inizio" aria-label="Torna all’inizio" title="Torna all’inizio"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 22V3M4 11l8-8 8 8"/></svg></a><a href="#more">#more</a><a href="#split">#split</a><a href="#bozic">#bozic</a><a href="#marke">#marke</a></nav>
 <dialog id="schermo" aria-label="Cartolina a schermo intero">
 <img alt="">
 <div id="testo" tabindex="0" role="region" aria-label="Testo della cartolina"></div>
@@ -942,7 +1046,7 @@ Dr. [?] Dimanche je serai à Karlovac.</p><p class="nota">[?] lettura incerta. [
 <button id="flow" type="button" hidden><span>Fai scorrere</span></button>
 <script>
 (function(){
-var karte=[].slice.call(document.querySelectorAll('.k')),body=document.body,b=document.getElementById('flow');
+var karte=[].slice.call(document.querySelectorAll('.k,.f')),body=document.body,b=document.getElementById('flow');
 if(!('IntersectionObserver' in window)){document.documentElement.classList.remove('js');return}
 // Ogni cartolina arriva quando entra nello schermo.
 var arriva=new IntersectionObserver(function(es){es.forEach(function(e){
@@ -950,14 +1054,15 @@ if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('in');ar
 })},{rootMargin:'0px 0px -12% 0px'});
 // Il menu segna la serie in cui ci si trova.
 var voci=[].slice.call(document.querySelectorAll('#menu a')),serie='inizio';
-[].forEach.call(document.querySelectorAll('main>.serie,main>.k'),function(x){if(x.id)serie=x.id;else x.serie=serie});
-function segna(x){var q=x.serie||(x.id==='inizio'?'inizio':'bozic');voci.forEach(function(a){
+[].forEach.call(document.querySelectorAll('main .serie,main .k,.marche'),function(x){var h=x.querySelector('.serie');if(x.id)serie=x.id;else x.serie=h?h.id:serie});
+function segna(x){var q=x.serie||(x.id==='inizio'?'inizio':'marke');voci.forEach(function(a){
 if(a.hash==='#'+q)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
 // Lo sfondo prende il colore della cartolina al centro.
 var tinge=new IntersectionObserver(function(es){es.forEach(function(e){
 if(e.isIntersecting){body.dataset.tone=e.target.dataset.c||"b";segna(e.target)}
 })},{rootMargin:'-50% 0px -49% 0px'});
-karte.forEach(function(k){arriva.observe(k);tinge.observe(k)});
+karte.forEach(function(k){arriva.observe(k);if(k.classList.contains('k'))tinge.observe(k)});
+tinge.observe(document.querySelector('.marche'));
 tinge.observe(document.querySelector('.apre'));tinge.observe(document.querySelector('.fine'));
 // Scorrimento automatico, solo su richiesta: si ferma al primo gesto.
 var va=false,y=0,t0=0;
