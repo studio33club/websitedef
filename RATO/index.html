@@ -101,7 +101,7 @@ figcaption{flex:0 1 25rem;min-width:0}
 #schermo{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;background:var(--bg);color:var(--fg);overflow:hidden}
 #schermo[open]{display:flex;align-items:center;justify-content:center;animation:apri .25s ease}
 #schermo::backdrop{background:none}
-#testo{flex:none;width:24rem;max-height:100%;overflow-y:auto;overscroll-behavior:contain;padding:5.5rem 1.8rem 2rem 2rem}
+#testo{flex:none;width:24rem;max-height:100%;overflow-y:auto;overscroll-behavior:contain;padding:5.5rem 1.8rem 6.5rem 2rem}
 #testo[hidden]{display:none}
 #testo .t{font-size:1.75rem}
 #testo .r,#testo .st,.tx,.mano{font-size:1.25rem;line-height:1.4}
@@ -111,6 +111,13 @@ figcaption{flex:0 1 25rem;min-width:0}
 .nota{margin-top:1.4em;font-size:1.05rem;line-height:1.35}
 #schermo.con img{width:min(calc(100% - 24rem),calc(100vh*var(--r)));width:min(calc(100% - 24rem),calc(100dvh*var(--r)))}
 #schermo img{flex:none;display:block;width:min(100vw,calc(100vh*var(--r)));width:min(100vw,calc(100dvh*var(--r)));height:auto}
+#schermo img.attende{opacity:0}
+#passi{position:absolute;right:0;bottom:0;width:24rem;display:flex;align-items:center;justify-content:space-between;background:var(--bg);padding:.75rem .75rem max(.75rem,env(safe-area-inset-bottom)) 2rem}
+#passi button{width:52px;height:52px;padding:0;border:0;background:var(--fg);color:var(--bg);cursor:pointer;touch-action:manipulation}
+#passi button:disabled{opacity:.3;cursor:default}
+#passi svg{display:block;margin:auto}
+#passi button:focus-visible{outline:3px solid var(--bg);outline-offset:-7px}
+#conta{font-size:1.25rem;font-variant-numeric:tabular-nums}
 #chiudi{position:absolute;top:max(.75rem,env(safe-area-inset-top));right:max(.75rem,env(safe-area-inset-right));width:52px;height:52px;padding:0;border:0;background:var(--fg);color:var(--bg);cursor:pointer}
 #chiudi svg{display:block;margin:auto}
 #chiudi:focus-visible{outline:3px solid var(--bg);outline-offset:-7px}
@@ -132,7 +139,8 @@ h1{font-size:min(25vw,22vh)}
 figcaption{padding:1.5rem .2rem 0}
 #schermo.con[open]{display:block;overflow-y:auto}
 #schermo.con img{width:min(100vw,calc(78vh*var(--r)));margin:0 auto}
-#schermo.con #testo{width:auto;max-height:none;overflow:visible;padding:1.6rem 1.3rem 3rem}
+#schermo.con #testo{width:auto;max-height:none;overflow:visible;padding:1.6rem 1.3rem 7rem}
+#passi{position:fixed;left:0;width:auto;padding-left:.75rem}
 #chiudi{position:fixed}
 .t{font-size:1.6rem}
 #flow{right:calc(var(--jamb) + .5rem);width:44px;height:44px;padding:0}
@@ -1042,6 +1050,7 @@ Dr. [?] Dimanche je serai à Karlovac.</p><p class="nota">[?] lettura incerta. [
 <img alt="">
 <div id="testo" tabindex="0" role="region" aria-label="Testo della cartolina"></div>
 <button id="chiudi" type="button" aria-label="Chiudi"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 3 21 21M21 3 3 21"/></svg></button>
+<div id="passi"><button id="prima" type="button" aria-label="Immagine precedente"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 12H3M11 4l-8 8 8 8"/></svg></button><p id="conta" aria-live="polite"></p><button id="dopo" type="button" aria-label="Immagine successiva"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></button></div>
 </dialog>
 <button id="flow" type="button" hidden><span>Fai scorrere</span></button>
 <script>
@@ -1085,23 +1094,51 @@ addEventListener('keydown',function(e){if(va&&e.target!==b)stop()});
 var s=document.getElementById('schermo'),si=s.querySelector('img'),te=document.getElementById('testo'),radice=document.documentElement;
 if(s.showModal){
 if(history.state&&history.state.karta)history.replaceState(null,'');
-karte.concat(document.querySelector('.copertina')).forEach(function(k){
+// Tutte le immagini in fila, nell'ordine della pagina: copertina, cartoline, francobolli.
+var fila=[document.querySelector('.copertina')].concat(karte),qui=0,aperta=0,
+prima=document.getElementById('prima'),dopo=document.getElementById('dopo'),conta=document.getElementById('conta');
+function file(n){return fila[n].querySelector('img').getAttribute('src')}
+function mostra(n){
+qui=n;
+var k=fila[n],im=k.querySelector('img'),c=k.querySelector('figcaption'),h=k.querySelector('.scritto');
+si.classList.add('attende');
+si.src=file(n);si.alt=im.alt;si.width=im.getAttribute('width');si.height=im.getAttribute('height');
+si.style.setProperty('--r',im.getAttribute('width')/im.getAttribute('height'));
+if(si.complete)si.classList.remove('attende');
+te.innerHTML=(c?'<div'+(c.lang?' lang="'+c.lang+'"':'')+'>'+c.innerHTML+'</div>':'')+(h?h.innerHTML:'');
+body.dataset.tone=s.dataset.tone=k.dataset.c||'b';s.scrollTop=te.scrollTop=0;
+prima.disabled=n===0;dopo.disabled=n===fila.length-1;conta.textContent=(n+1)+' / '+fila.length;
+// Le due vicine si caricano in anticipo, così il passaggio è immediato.
+[n+1,n-1].forEach(function(v){if(fila[v])new Image().src=file(v)})}
+si.addEventListener('load',function(){si.classList.remove('attende')});
+si.addEventListener('error',function(){si.classList.remove('attende')});
+function vai(d){if(s.open&&fila[qui+d])mostra(qui+d)}
+prima.addEventListener('click',function(){vai(-1)});
+dopo.addEventListener('click',function(){vai(1)});
+addEventListener('keydown',function(e){
+if(!s.open||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();vai(e.key==='ArrowRight'?1:-1)}});
+// Sul telefono si passa anche strisciando il dito di lato (non mentre si ingrandisce).
+var tx=null,ty=0;
+s.addEventListener('touchstart',function(e){var q=e.touches[0];
+tx=e.touches.length>1||q.clientX<24||q.clientX>innerWidth-24||(window.visualViewport&&visualViewport.scale>1.05)?null:q.clientX;ty=q.clientY},{passive:true});
+s.addEventListener('touchend',function(e){if(tx===null)return;
+var q=e.changedTouches[0],x=q.clientX-tx,y=q.clientY-ty;tx=null;
+if(Math.abs(x)>50&&Math.abs(x)>1.6*Math.abs(y))vai(x<0?1:-1)},{passive:true});
+fila.forEach(function(k,n){
 var im=k.querySelector('img');
 im.tabIndex=0;im.setAttribute('role','button');im.setAttribute('aria-label','Apri a schermo intero: '+im.alt);
 function apri(){
 if(s.open)return;
 if(va)stop();
-si.src=im.getAttribute('src');si.alt=im.alt;si.width=im.getAttribute('width');si.height=im.getAttribute('height');
-si.style.setProperty('--r',im.getAttribute('width')/im.getAttribute('height'));
-var c=k.querySelector('figcaption'),h=k.querySelector('.scritto');
-te.innerHTML=(c?'<div'+(c.lang?' lang="'+c.lang+'"':'')+'>'+c.innerHTML+'</div>':'')+(h?h.innerHTML:'');
-te.hidden=!c&&!h;s.classList.toggle('con',!te.hidden);
-s.dataset.tone=k.dataset.c||'b';radice.classList.add('aperta');history.scrollRestoration='manual';s.showModal();s.scrollTop=te.scrollTop=0;document.getElementById('chiudi').focus();history.pushState({karta:1},'')}
+aperta=n;s.classList.add('con');radice.classList.add('aperta');history.scrollRestoration='manual';s.showModal();mostra(n);document.getElementById('chiudi').focus();history.pushState({karta:1},'')}
 im.addEventListener('click',apri);
 im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();apri()}})});
 document.getElementById('chiudi').addEventListener('click',function(){s.close()});
 s.addEventListener('click',function(e){if(e.target===s)s.close()});
 s.addEventListener('close',function(){radice.classList.remove('aperta');si.removeAttribute('src');
+// Chiudendo ci si ritrova sull'ultima immagine guardata.
+if(qui!==aperta){var k=fila[qui],im=k.querySelector('img');m=k.querySelector('.dent')||im;m.style.transition='none';k.classList.add('in');im.scrollIntoView({block:'center'});im.focus({preventScroll:true});setTimeout(function(){m.style.transition=''},50)}
 if(history.state&&history.state.karta)history.back()});
 addEventListener('popstate',function(){if(s.open)s.close();setTimeout(function(){history.scrollRestoration='auto'},100)})}
 })();
