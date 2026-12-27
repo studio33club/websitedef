@@ -1,0 +1,93 @@
+@font-face{font-family:Caprasimo;src:url(caprasimo.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--ink:#47182b;--paglia:#e3ca93;--g:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:76px;scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+h1,h2,h3,.nome{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tovaglia{background:#2a3160 url(tovaglia.webp) 50% 0/240px 360px}
+/* cartoncini avorio appoggiati sulla tovaglia: tengono leggibili i testi */
+.carta{background:#fbf6ea;padding:clamp(18px,1.9vw,30px);box-shadow:0 1px 0 #0e1230,6px 9px 0 #0e123073}
+/* menu dei capitoli */
+.menu{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff;display:flex;overflow-x:auto;scrollbar-width:none;padding-inline:calc(var(--g) - 12px)}
+.menu::-webkit-scrollbar{display:none}
+.menu a{flex:none;padding:15px 12px;font-size:16px;line-height:1.2;font-weight:500;text-decoration:none;min-height:50px}
+.menu a:hover{text-decoration:underline}
+.menu a[aria-current]{background:var(--paglia);color:var(--ink)}
+.menu :focus-visible{outline-color:var(--paglia);outline-offset:-4px}
+/* la tavola */
+.tavola{padding:clamp(22px,3vw,44px) var(--g) clamp(30px,3vw,48px);display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(22px,2.4vw,36px) clamp(14px,1.8vw,28px);max-width:1500px;margin:auto}
+.tavola .piatto{flex:0 1 calc((100% - 4*clamp(14px,1.8vw,28px))/5)}
+.titolo{flex:0 0 100%;padding:0;display:grid;grid-template-columns:minmax(0,9fr) minmax(0,14fr)}
+.titolo img{width:100%;height:100%;object-fit:cover}
+.titolo>div{margin:clamp(12px,1.2vw,18px);border:1px solid #b08a45;outline:1px solid #b08a45;outline-offset:-6px;padding:clamp(20px,2.6vw,64px) clamp(22px,4vw,64px);display:flex;flex-direction:column;justify-content:center}
+.titolo h1{font-size:clamp(3rem,7.2vw,7rem);line-height:.95}
+.titolo h1 span{display:block;white-space:nowrap;font-size:.42em;line-height:1.15}
+.titolo p{margin-top:clamp(1rem,1.8vw,1.8rem);font-size:clamp(17px,1.5vw,22px);line-height:1.5;max-width:34em;text-wrap:pretty}
+.piatto{text-decoration:none;text-align:center;display:block}
+.piatto img{width:100%;transition:transform .5s cubic-bezier(.2,.8,.3,1)}
+.piatto:hover img{transform:rotate(14deg)}
+.piatto .nome{display:inline-block;max-width:10.6em;background:#fbf6ea;padding:.38em .45em .42em;font-size:clamp(1.1rem,1.6vw,1.6rem);margin-top:.6rem}
+.piatto:hover .nome{text-decoration:underline;text-decoration-thickness:2px}
+/* indice */
+.cerca{background:var(--paglia);padding:22px var(--g)}
+.cerca label{font-family:Caprasimo,Georgia,serif;font-size:1.35rem;display:block;margin-bottom:8px}
+.cerca input{width:min(100%,34rem);font:inherit;font-size:18px;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:0;padding:11px 14px}
+.cerca p{min-height:1.5em;margin-top:6px}
+.cap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:1rem clamp(24px,5vw,80px);padding:clamp(36px,5vw,72px) var(--g);border-bottom:2px solid var(--ink)}
+.cap h2{font-size:clamp(2rem,3.6vw,3.3rem)}
+.cap>div>img{width:min(60%,210px);margin-top:1.2rem}
+.cap h3{font-size:1.25rem;color:#8a4526;margin:2.2rem 0 .3rem}.cap h3:first-child{margin-top:.4rem}
+.presto{font-size:1.25rem;padding:.75rem 0}
+.da{margin-top:.9rem;font-size:1.15rem;font-weight:500}
+.cap ul{list-style:none;padding:0}
+.cap li+li{border-top:1px solid #47182b40}
+.cap li>*{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.1rem 1.5rem;padding:.75rem 0;text-decoration:none}
+.cap li .nome{font-size:clamp(1.3rem,2vw,1.8rem)}
+.cap li a:hover .nome{color:#9a4a26}
+.cap li small{font-size:16px}
+[hidden]{display:none!important}
+/* ricetta */
+.testa{padding:clamp(30px,4.5vw,64px) var(--g);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px clamp(24px,5vw,80px);align-items:center}
+.testa h1{font-size:clamp(2.4rem,5.2vw,4.8rem);overflow-wrap:break-word;hyphens:manual}
+.forno{display:inline-block;margin-top:1.4rem;background:var(--paglia);padding:.55em .9em;font-weight:600;font-size:1.1rem;line-height:1.35}
+.testa figure img{width:100%;max-height:62vh;object-fit:contain;object-position:right}
+.testa .disegno{max-width:400px;margin-left:auto}
+.testa .carta{justify-self:start}
+.testa figcaption{font-size:14px;padding:8px 12px;background:#fbf6ea;width:fit-content;margin-left:auto}
+.corpo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px clamp(28px,6vw,96px);padding:clamp(34px,5vw,72px) var(--g)}
+.corpo.solo{grid-template-columns:minmax(0,1fr)}
+.solo .ingr{columns:2 20rem;column-gap:clamp(28px,6vw,96px)}.solo .ingr h2{column-span:all}
+.gruppo{break-inside:avoid}
+.corpo h2{font-size:clamp(1.8rem,2.8vw,2.5rem);margin-bottom:1rem}
+.corpo h3{font-size:1.3rem;margin:1.6rem 0 .5rem}
+.corpo h2+h3,.corpo h2+.gruppo h3{margin-top:0}
+.ingr ul{list-style:none;padding:0}
+.ingr li{border-bottom:1px solid #47182b33;break-inside:avoid}
+.ingr label{display:flex;gap:.8rem;align-items:flex-start;padding:.62rem 0;font-size:18px;line-height:1.4;cursor:pointer}
+.ingr input{appearance:none;flex:none;width:22px;height:22px;margin:1px 0 0;border:2px solid var(--ink);border-radius:50%;background:#fff}
+.ingr input:checked{background:radial-gradient(var(--ink) 0 45%,#0000 50%),var(--paglia)}
+.ingr input:checked+span{text-decoration:line-through;opacity:.65}
+.proc{font-size:clamp(18px,1.45vw,21px);line-height:1.6;max-width:42rem}
+.proc p+p{margin-top:1em}
+.proc ol{padding-left:1.4em}.proc li+li{margin-top:.6em}.proc li::marker{font-family:Caprasimo,serif}
+.giro{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink)}
+.giro a{padding:26px var(--g);text-decoration:none}
+.giro a:hover{background:var(--paglia)}
+.giro a+a{text-align:right;border-left:2px solid var(--ink)}
+.giro .nome{display:block;font-size:clamp(1.2rem,2.2vw,1.9rem)}
+footer{padding:36px var(--g) 48px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+@media(max-width:800px){
+.tavola .piatto{flex-basis:calc(50% - 7px)}
+.tavola .piatto:nth-child(2){flex-basis:88%;max-width:440px}
+.titolo{grid-template-columns:minmax(0,1fr)}.titolo h1{font-size:clamp(3rem,16.5vw,6rem)}
+.piatto .nome{font-size:1.08rem;padding-inline:.5em}
+.cap,.testa,.corpo{grid-template-columns:minmax(0,1fr)}
+.cap>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:16px}.cap>div>img{width:92px;margin:0}
+.testa figure img{object-position:left}.testa .disegno{max-width:260px;margin:0}.testa figcaption{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.menu,.giro,footer,.testa figure{display:none}.tovaglia{background:none}.testa,.corpo{padding:0 0 1cm}}
