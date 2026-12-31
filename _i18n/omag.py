@@ -4,6 +4,9 @@ Da lanciare DOPO build.py ed eventi.py. Si puo rilanciare: sostituisce quello ch
 import re,pathlib
 RADICE=pathlib.Path(__file__).resolve().parent.parent
 URL="https://it.ra.co/events/2620742"
+# In home il pulsante porta alla prenotazione, in Resonance alla pagina RA
+PRENOTA="https://calendly.com/studio33trastevere/o-mag-issue_1-reveal?month=2027-01"
+CTA_HOME={"it":"Prenota il tuo posto","en":"Book your place","es":"Reserva tu plaza","fr":"Réservez votre place","ar":"احجز مكانك","hi":"अपनी सीट बुक करें","ja":"席を予約する","zh":"预订席位"}
 FINE="2027-01-11T00:00:00+01:00"
 # occhiello, riga, data, luogo e ingresso, bottone
 T={
@@ -19,18 +22,18 @@ T={
 TITOLO="From the Real to the Downright Unreal"
 # sottotitolo solo per Resonance
 SOTTO={"it":"Ascolto collettivo di un’opera inedita","en":"Collective listening of an unreleased work","es":"Escucha colectiva de una obra inédita","fr":"Écoute collective d’une œuvre inédite"}
-def testo(l,sotto=None):
+def testo(l,url,sotto=None,cta=None):
     k,a,d,p,c=T[l]
-    a=sotto or a
+    a=sotto or a; c=cta or c
     return f"""<div class="tx">
       <span class="k">{k}</span>
       <h2><span dir="ltr" lang="en">{TITOLO}</span></h2>
       <span class="a">{a}</span>
       <span class="d">{d}</span>
       <span class="p">{p}</span>
-      <a class="cta" href="{URL}" target="_blank" rel="noopener">{c}</a>
+      <a class="cta" href="{url}" target="_blank" rel="noopener">{c}</a>
     </div>"""
-IMG=f'<a class="im" href="{URL}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/omag-flyer.jpg" width="1080" height="1350" alt="" loading="lazy" decoding="async"></a>'
+img=lambda url:f'<a class="im" href="{url}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/omag-flyer.jpg" width="1080" height="1350" alt="" loading="lazy" decoding="async"></a>'
 H2='color:#fff;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.02;font-weight:700;letter-spacing:-.03em!important'
 CSS_HOME=f"""<style>
 .s33-eventi .om{{background:#5d418b;color:#fff}}
@@ -65,16 +68,16 @@ for l in T:
     d=RADICE if l=="it" else RADICE/l
     slide=f"""{A}{CSS_HOME}
 <div class="ev om" role="group" aria-label="o—mag" data-end="{FINE}">
-    {IMG}
-    {testo(l)}
+    {img(PRENOTA)}
+    {testo(l,PRENOTA,cta=CTA_HOME[l])}
   </div>{Z}
 """
     metti(d/"index.html",r'<div class="evn"><button type="button" class="ps"',slide,True)
     if l in("it","en","es","fr"):
         sez=f"""{A}{CSS_RES}
 <section class="omag" id="evento-omag" aria-label="{TITOLO}">
-    {IMG}
-    {testo(l,SOTTO[l])}
+    {img(URL)}
+    {testo(l,URL,SOTTO[l])}
 </section>
 <script>if(Date.now()>=Date.parse('{FINE}'))document.getElementById('evento-omag').remove()</script>{Z}
 """
